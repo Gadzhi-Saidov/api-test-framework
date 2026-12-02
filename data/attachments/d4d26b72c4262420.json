@@ -1,0 +1,18 @@
+{
+  "id": 8299598437551,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Donald-597",
+  "photoUrls": [
+    "https://dummyimage.com/217x312"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fnLn"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2301506632718,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephanie-321",
+  "photoUrls": [
+    "https://placekittens.com/875/949"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ubxF"
+    }
+  ],
+  "status": "available"
+}

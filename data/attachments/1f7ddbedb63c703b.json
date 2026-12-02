@@ -1,0 +1,18 @@
+{
+  "id": 5372617013461,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kendra-976",
+  "photoUrls": [
+    "https://placekittens.com/254/625"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qwJz"
+    }
+  ],
+  "status": "available"
+}

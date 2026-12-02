@@ -1,2 +1,0 @@
-INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/pet/abc "HTTP/1.1 400 Bad Request"
-INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/pet/abc "400 Bad Request" (14 ms)

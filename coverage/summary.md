@@ -21,7 +21,7 @@
 | GET | `/user/logout` | — | — | 1 |
 | GET | `/user/{username}` | 200, 404 | 400 | 8 |
 | PUT | `/user/{username}` | — | — | 1 |
-| DELETE | `/user/{username}` | — | 400, 404 | 11 |
+| DELETE | `/user/{username}` | — | 400, 404 | 10 |
 
 **Status codes returned by the service but missing from the spec:**
 - POST `/pet`: 400

@@ -1,0 +1,18 @@
+{
+  "id": 5239106465604,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Daniel-515",
+  "photoUrls": [
+    "https://dummyimage.com/8x593"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cKxY"
+    }
+  ],
+  "status": "available"
+}

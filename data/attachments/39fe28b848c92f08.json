@@ -1,0 +1,18 @@
+{
+  "id": 7234792582521,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michael-705",
+  "photoUrls": [
+    "https://picsum.photos/707/563"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GpuB"
+    }
+  ],
+  "status": "sold"
+}

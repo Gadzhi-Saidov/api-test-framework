@@ -1,0 +1,18 @@
+{
+  "id": 4927464952447,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Paul-531",
+  "photoUrls": [
+    "https://dummyimage.com/700x463"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qTRH"
+    }
+  ],
+  "status": "available"
+}

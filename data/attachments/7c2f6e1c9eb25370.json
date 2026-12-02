@@ -1,0 +1,18 @@
+{
+  "id": 6779520717073,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brian-964",
+  "photoUrls": [
+    "https://dummyimage.com/641x107"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kxTs"
+    }
+  ],
+  "status": "available"
+}

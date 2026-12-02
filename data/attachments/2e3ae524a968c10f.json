@@ -1,0 +1,18 @@
+{
+  "id": 1585897338772,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sharon-904",
+  "photoUrls": [
+    "https://placekittens.com/532/341"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jqAP"
+    }
+  ],
+  "status": "available"
+}

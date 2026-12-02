@@ -83,7 +83,9 @@ pytest -m smoke                              # critical path only
 python scripts/swagger_coverage.py           # coverage report -> swagger-coverage/report/index.html
 allure serve allure-results                  # Allure report
 
-PETSTORE_URL=http://localhost:8080/api/v3 pytest   # any other stand, e.g. a local Docker Petstore
+# isolated local stand (the same one CI uses)
+docker run -d -p 8080:8080 swaggerapi/petstore3:unstable
+PETSTORE_URL=http://localhost:8080/api/v3 pytest -n 4
 ```
 
 Docker:
@@ -93,6 +95,9 @@ docker build -t petstore-tests . && docker run --rm petstore-tests
 ```
 
 ## CI
+
+The service under test runs in CI as a Docker **service container** (`swaggerapi/petstore3`), so every run gets a
+clean, isolated stand: no shared state with other users of the public demo and no flakiness from its outages.
 
 `lint` (ruff) → `api-tests` (4 parallel workers, one rerun for network flakiness, swagger coverage gate)
 → `report` (Allure with run history + coverage page to GitHub Pages). Also runs daily on a schedule.

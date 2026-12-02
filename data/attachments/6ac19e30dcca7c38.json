@@ -1,0 +1,18 @@
+{
+  "id": 5051104759238,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Troy-322",
+  "photoUrls": [
+    "https://dummyimage.com/819x77"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lbaN"
+    }
+  ],
+  "status": "pending"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3916691040576,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Renamed",
+  "photoUrls": [
+    "https://placekittens.com/569/514"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dfZX"
+    }
+  ],
+  "status": "sold"
+}

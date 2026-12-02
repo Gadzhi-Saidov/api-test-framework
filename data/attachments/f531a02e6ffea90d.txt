@@ -1,4 +1,0 @@
-INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/pet "HTTP/1.1 500 Internal Server Error"
-INFO     api: HTTP Request: POST http://localhost:8080/api/v3/pet "500 Internal Server Error" (9 ms)
-INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/pet "HTTP/1.1 500 Internal Server Error"
-INFO     api: HTTP Request: POST http://localhost:8080/api/v3/pet "500 Internal Server Error" (6 ms)

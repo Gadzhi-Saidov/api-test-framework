@@ -2,14 +2,14 @@
   "service": "petstore",
   "spec": "http://localhost:8080/api/v3/openapi.json",
   "operations": {
-    "covered": 15,
+    "covered": 19,
     "total": 19,
-    "percent": 78.9
+    "percent": 100.0
   },
   "status_codes": {
-    "covered": 13,
+    "covered": 20,
     "total": 32,
-    "percent": 40.6
+    "percent": 62.5
   },
   "endpoints": [
     {
@@ -23,10 +23,11 @@
         404,
         405
       ],
-      "covered": [],
-      "undocumented": [
-        500
+      "covered": [
+        200,
+        404
       ],
+      "undocumented": [],
       "calls": 2
     },
     {
@@ -42,10 +43,9 @@
         200
       ],
       "undocumented": [
-        400,
-        500
+        400
       ],
-      "calls": 32
+      "calls": 20
     },
     {
       "method": "GET",
@@ -57,12 +57,11 @@
         400
       ],
       "covered": [
+        200,
         400
       ],
-      "undocumented": [
-        500
-      ],
-      "calls": 7
+      "undocumented": [],
+      "calls": 5
     },
     {
       "method": "GET",
@@ -73,9 +72,11 @@
         200,
         400
       ],
-      "covered": [],
+      "covered": [
+        200
+      ],
       "undocumented": [],
-      "calls": 0
+      "calls": 1
     },
     {
       "method": "GET",
@@ -92,10 +93,8 @@
         400,
         404
       ],
-      "undocumented": [
-        500
-      ],
-      "calls": 6
+      "undocumented": [],
+      "calls": 8
     },
     {
       "method": "POST",
@@ -106,8 +105,10 @@
         405
       ],
       "covered": [],
-      "undocumented": [],
-      "calls": 0
+      "undocumented": [
+        200
+      ],
+      "calls": 1
     },
     {
       "method": "DELETE",
@@ -121,10 +122,9 @@
         400
       ],
       "undocumented": [
-        200,
-        500
+        200
       ],
-      "calls": 7
+      "calls": 19
     },
     {
       "method": "POST",
@@ -134,9 +134,11 @@
       "documented": [
         200
       ],
-      "covered": [],
+      "covered": [
+        200
+      ],
       "undocumented": [],
-      "calls": 0
+      "calls": 1
     },
     {
       "method": "GET",
@@ -161,9 +163,11 @@
         200,
         405
       ],
-      "covered": [],
+      "covered": [
+        200
+      ],
       "undocumented": [],
-      "calls": 0
+      "calls": 6
     },
     {
       "method": "GET",
@@ -176,10 +180,11 @@
         404
       ],
       "covered": [
+        200,
         404
       ],
       "undocumented": [],
-      "calls": 1
+      "calls": 3
     },
     {
       "method": "DELETE",
@@ -193,8 +198,10 @@
       "covered": [
         400
       ],
-      "undocumented": [],
-      "calls": 1
+      "undocumented": [
+        200
+      ],
+      "calls": 7
     },
     {
       "method": "POST",

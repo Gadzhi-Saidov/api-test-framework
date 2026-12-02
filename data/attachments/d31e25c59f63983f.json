@@ -1,0 +1,18 @@
+{
+  "id": 8212109479361,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jessica-875",
+  "photoUrls": [
+    "https://dummyimage.com/936x785"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-aNQb"
+    }
+  ],
+  "status": "available"
+}

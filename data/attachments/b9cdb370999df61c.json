@@ -1,0 +1,18 @@
+{
+  "id": 6898018946903,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sarah-468",
+  "photoUrls": [
+    "https://picsum.photos/601/78"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vTIZ"
+    }
+  ],
+  "status": "available"
+}

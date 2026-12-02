@@ -1,0 +1,28 @@
+POST http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 174
+content-type: application/json
+
+{
+  "id": 4458245079794,
+  "name": "Christina-794",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://picsum.photos/644/889"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nBcZ"
+    }
+  ],
+  "status": "sold"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6571883979384,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Nicole-738",
+  "photoUrls": [
+    "https://picsum.photos/820/529"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-PNbF"
+    }
+  ],
+  "status": "available"
+}

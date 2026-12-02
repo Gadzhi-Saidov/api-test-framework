@@ -1,0 +1,18 @@
+{
+  "id": 7657107077188,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Darryl-457",
+  "photoUrls": [
+    "https://dummyimage.com/777x173"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GCNz"
+    }
+  ],
+  "status": "available"
+}

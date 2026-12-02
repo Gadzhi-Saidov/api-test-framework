@@ -52,25 +52,24 @@ jobs:
             sleep 2
           done
           echo "Petstore did not start" && exit 1
+      - name: Save the OpenAPI spec of the stand (the board compares the tests with it)
+        run: mkdir -p qa-board-results && curl -sf "$PETSTORE_URL/openapi.json" -o qa-board-results/openapi.json
       # the suite is parallel-safe (pytest -n 4), but the Petstore demo server returns 500 under
-      # concurrent writes (see "Bugs found" in README), so CI runs it sequentially: ~10 seconds anyway
+      # concurrent writes (see "Bugs found" in README), so CI runs it sequentially: a few seconds anyway
       - name: Run tests
         run: pytest --reruns 1 --reruns-delay 2 -v
-      - name: Swagger coverage
+      - name: Swagger coverage gate (90 % of operations)
         if: always()
-        run: |
-          python scripts/swagger_coverage.py --min 90
-          cat swagger-coverage/report/summary.md >> "$GITHUB_STEP_SUMMARY"
+        run: >
+          qa-board coverage --spec qa-board-results/openapi.json --service petstore
+          --calls qa-board-results/calls --out qa-board-results/gate --min 90
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: allure-results
-          path: allure-results
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: swagger-coverage
-          path: swagger-coverage/report
+          name: test-results
+          path: |
+            allure-results
+            qa-board-results
 
   report:
     needs: api-tests
@@ -78,45 +77,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-        with:
-          path: repo
       - uses: actions/download-artifact@v8
         with:
-          name: allure-results
-          path: allure-results
-      - uses: actions/download-artifact@v8
-        with:
-          name: swagger-coverage
-          path: swagger-coverage
-      - name: Keep the history of previous runs (trend graphs)
-        uses: actions/checkout@v7
-        continue-on-error: true
-        with:
-          ref: gh-pages
-          path: gh-pages
-      - run: |
-          mkdir -p allure-results/history
-          cp -r gh-pages/history/. allure-results/history/ 2>/dev/null || true
-      - uses: actions/setup-java@v6
-        with:
-          distribution: temurin
-          java-version: "21"
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "24"
-      - name: Generate Allure report
-        run: |
-          npx --yes allure-commandline@2.46.2 generate allure-results -o site --clean
-          cp -r swagger-coverage site/coverage
-      - name: Build QA Board
-        run: |
-          python3 repo/scripts/qa_board.py \
-            --config repo/qa-board.json \
-            --coverage swagger-coverage/coverage-report.json \
-            --allure-summary site/widgets/summary.json \
-            --history gh-pages/board/history.json \
-            --out site/board
-      - uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: site
+          name: test-results
+      # QA Board + Allure report + coverage pages -> GitHub Pages (https://github.com/Gadzhi-Saidov/qa-board)
+      - uses: Gadzhi-Saidov/qa-board@v1

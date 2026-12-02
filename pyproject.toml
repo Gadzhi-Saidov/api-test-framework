@@ -12,6 +12,7 @@ dependencies = [
     "pydantic==2.13.5",
     "allure-pytest==2.16.2",
     "Faker==40.63.0",
+    "qa-board @ git+https://github.com/Gadzhi-Saidov/qa-board@v1",
 ]
 
 [project.optional-dependencies]

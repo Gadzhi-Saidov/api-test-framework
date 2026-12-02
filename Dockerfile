@@ -7,4 +7,4 @@ RUN pip install --no-cache-dir -e ".[dev]"
 COPY . .
 
 # docker build -t petstore-tests . && docker run --rm -e PETSTORE_URL=... petstore-tests
-CMD ["sh", "-c", "pytest -n 4 && python scripts/swagger_coverage.py"]
+CMD ["pytest"]

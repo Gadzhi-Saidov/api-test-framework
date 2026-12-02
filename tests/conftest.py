@@ -4,8 +4,6 @@ import pytest
 
 from petstore_qa.api import ApiManager
 from petstore_qa.assertions import check
-from petstore_qa.base import tracker
-from petstore_qa.config import settings
 from petstore_qa.fake import factory
 from petstore_qa.models import Pet, User
 
@@ -32,8 +30,3 @@ def created_user(api: ApiManager) -> Iterator[User]:
     check.status_code(api.user.create_user(user), 200)
     yield user
     api.user.delete_user(user.username)
-
-
-def pytest_sessionfinish(session):
-    """Every worker saves the endpoints it called; scripts/swagger_coverage.py builds the report."""
-    tracker.dump(settings.coverage_dir)

@@ -12,8 +12,8 @@ from typing import Any
 
 import allure
 import httpx
+from qa_board import tracker
 
-from petstore_qa.base.coverage_tracker import tracker
 from petstore_qa.config import settings
 from petstore_qa.enums import Endpoint
 
@@ -85,7 +85,7 @@ class BaseApiClient:
                 response.reason_phrase,
                 elapsed_ms,
             )
-            tracker.track(endpoint.method, endpoint.path, response.status_code)
+            tracker.track(endpoint.method, endpoint.path, response.status_code, service=settings.service_key)
             self._attach(response)
         return response
 

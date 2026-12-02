@@ -6,3 +6,5 @@ __pycache__/
 allure-results/
 allure-report/
 swagger-coverage/
+qa-board-results/
+qa-board-site/

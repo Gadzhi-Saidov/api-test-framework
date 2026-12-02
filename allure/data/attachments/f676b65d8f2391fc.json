@@ -1,0 +1,19 @@
+{
+  "id": 4870785188334,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Miguel-736",
+  "photoUrls": [
+    "https://placekittens.com/674/253",
+    "/tmp/inflector1753397624381028581.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-igtT"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4993480311208,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Emma-406",
+  "photoUrls": [
+    "https://placekittens.com/317/368"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-RdZz"
+    }
+  ],
+  "status": "available"
+}

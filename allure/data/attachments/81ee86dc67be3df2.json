@@ -1,0 +1,18 @@
+{
+  "id": 338001535189,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Renamed",
+  "photoUrls": [
+    "https://picsum.photos/916/705"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-CqvH"
+    }
+  ],
+  "status": "sold"
+}

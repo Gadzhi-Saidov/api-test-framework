@@ -1,0 +1,18 @@
+{
+  "id": 8162941355447,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Shannon-272",
+  "photoUrls": [
+    "https://picsum.photos/916/167"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cDXG"
+    }
+  ],
+  "status": "available"
+}

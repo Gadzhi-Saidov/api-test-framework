@@ -1,0 +1,18 @@
+{
+  "id": 8431606695414,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kenneth-963",
+  "photoUrls": [
+    "https://placekittens.com/162/448"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Ztbl"
+    }
+  ],
+  "status": "available"
+}

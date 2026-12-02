@@ -1,0 +1,18 @@
+{
+  "id": 6933470706240,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephen-737",
+  "photoUrls": [
+    "https://placekittens.com/773/125"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-wZdd"
+    }
+  ],
+  "status": "available"
+}

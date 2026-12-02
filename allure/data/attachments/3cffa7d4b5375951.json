@@ -1,0 +1,18 @@
+{
+  "id": 5325759382965,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Adam-971",
+  "photoUrls": [
+    "https://picsum.photos/93/936"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Nzyn"
+    }
+  ],
+  "status": "sold"
+}

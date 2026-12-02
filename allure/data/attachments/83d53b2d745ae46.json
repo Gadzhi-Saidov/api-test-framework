@@ -1,0 +1,18 @@
+{
+  "id": 8366063819888,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alice-986",
+  "photoUrls": [
+    "https://placekittens.com/907/153"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xgtW"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6976479525103,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Patricia-345",
+  "photoUrls": [
+    "https://picsum.photos/32/76"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fNfK"
+    }
+  ],
+  "status": "pending"
+}

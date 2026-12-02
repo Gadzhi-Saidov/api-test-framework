@@ -1,0 +1,18 @@
+{
+  "id": 3177197479292,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Anthony-568",
+  "photoUrls": [
+    "https://picsum.photos/603/921"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qQTM"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+curl -X POST http://localhost:8080/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 1792323103905,
+  "name": "Tracie-776",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://dummyimage.com/92x326"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qVlo"
+    }
+  ],
+  "status": "available"
+}'

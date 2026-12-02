@@ -1,0 +1,18 @@
+{
+  "id": 201019276862,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lisa-776",
+  "photoUrls": [
+    "https://placekittens.com/265/559"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-igCi"
+    }
+  ],
+  "status": "available"
+}

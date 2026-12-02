@@ -1,0 +1,8 @@
+INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/pet "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: POST http://localhost:8080/api/v3/pet "200 OK" (4 ms)
+INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/store/order "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: POST http://localhost:8080/api/v3/store/order "200 OK" (2 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/store/order/386423 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/store/order/386423 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/pet/5973146203083 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/pet/5973146203083 "200 OK" (1 ms)

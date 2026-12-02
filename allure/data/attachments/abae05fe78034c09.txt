@@ -1,0 +1,1 @@
+curl -X POST 'http://localhost:8080/api/v3/pet/8509314623661?name=FormName&status=pending' -H 'accept: application/json'

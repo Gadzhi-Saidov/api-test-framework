@@ -1,0 +1,18 @@
+{
+  "id": 1170168921724,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Edwin-783",
+  "photoUrls": [
+    "https://picsum.photos/842/332"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-WItW"
+    }
+  ],
+  "status": "available"
+}

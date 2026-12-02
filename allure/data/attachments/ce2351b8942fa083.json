@@ -1,0 +1,18 @@
+{
+  "id": 901358569365,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Martin-400",
+  "photoUrls": [
+    "https://placekittens.com/927/618"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-JwtT"
+    }
+  ],
+  "status": "available"
+}

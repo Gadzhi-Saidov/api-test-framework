@@ -1,0 +1,18 @@
+{
+  "id": 1514798002272,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Joseph-962",
+  "photoUrls": [
+    "https://dummyimage.com/310x438"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-LdpA"
+    }
+  ],
+  "status": "available"
+}

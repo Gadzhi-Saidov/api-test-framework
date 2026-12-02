@@ -1,0 +1,18 @@
+{
+  "id": 1792323103905,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tracie-776",
+  "photoUrls": [
+    "https://dummyimage.com/92x326"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qVlo"
+    }
+  ],
+  "status": "available"
+}

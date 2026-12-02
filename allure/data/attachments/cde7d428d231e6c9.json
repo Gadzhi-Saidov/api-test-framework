@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2069886267422,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Mary-163",
+    "photoUrls": [
+      "https://placekittens.com/955/787"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-NQFc"
+      }
+    ],
+    "status": "available"
+  }
+]

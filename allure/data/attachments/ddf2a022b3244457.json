@@ -1,0 +1,199 @@
+[
+  {
+    "id": 1,
+    "category": {
+      "id": 2,
+      "name": "Cats"
+    },
+    "name": "Cat 1",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag1"
+      },
+      {
+        "id": 2,
+        "name": "tag2"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 2,
+    "category": {
+      "id": 2,
+      "name": "Cats"
+    },
+    "name": "Cat 2",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag2"
+      },
+      {
+        "id": 2,
+        "name": "tag3"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 4,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Dog 1",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag1"
+      },
+      {
+        "id": 2,
+        "name": "tag2"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 7,
+    "category": {
+      "id": 4,
+      "name": "Lions"
+    },
+    "name": "Lion 1",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag1"
+      },
+      {
+        "id": 2,
+        "name": "tag2"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 8,
+    "category": {
+      "id": 4,
+      "name": "Lions"
+    },
+    "name": "Lion 2",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag2"
+      },
+      {
+        "id": 2,
+        "name": "tag3"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 9,
+    "category": {
+      "id": 4,
+      "name": "Lions"
+    },
+    "name": "Lion 3",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag3"
+      },
+      {
+        "id": 2,
+        "name": "tag4"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 10,
+    "category": {
+      "id": 3,
+      "name": "Rabbits"
+    },
+    "name": "Rabbit 1",
+    "photoUrls": [
+      "url1",
+      "url2"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "tag3"
+      },
+      {
+        "id": 2,
+        "name": "tag4"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 1792323103905,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Tracie-776",
+    "photoUrls": [
+      "https://dummyimage.com/92x326"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-qVlo"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 201019276862,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Lisa-776",
+    "photoUrls": [
+      "https://placekittens.com/265/559"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-igCi"
+      }
+    ],
+    "status": "available"
+  }
+]

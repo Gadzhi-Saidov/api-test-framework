@@ -9,6 +9,7 @@ class Settings:
     base_url: str = os.getenv("PETSTORE_URL", "https://petstore3.swagger.io/api/v3")
     api_key: str = os.getenv("PETSTORE_API_KEY", "special-key")  # public demo key from the Petstore docs
     timeout: float = float(os.getenv("API_TIMEOUT", "15"))
+    service_key: str = os.getenv("SERVICE_KEY", "petstore")
     coverage_dir: str = os.getenv("COVERAGE_DIR", "swagger-coverage/raw")
 
     @property

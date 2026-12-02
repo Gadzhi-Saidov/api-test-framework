@@ -48,6 +48,7 @@ def build(spec: dict, calls: dict) -> list[dict]:
                     "method": method.upper(),
                     "path": path,
                     "summary": op.get("summary", ""),
+                    "tag": (op.get("tags") or ["other"])[0],
                     "documented": documented,
                     "covered": sorted(c for c in documented if c in hit),
                     "undocumented": sorted(c for c in hit if c not in documented),
@@ -76,6 +77,15 @@ def render(rows: list[dict], out: Path) -> tuple[float, float]:
     badge = {"schemaVersion": 1, "label": "swagger coverage", "message": f"{op_pct:g}%"}
     badge["color"] = badge_color(op_pct)
     (out / "badge.json").write_text(json.dumps(badge))
+
+    report = {
+        "service": settings.service_key,
+        "spec": settings.openapi_url,
+        "operations": {"covered": ops_covered, "total": ops_total, "percent": op_pct},
+        "status_codes": {"covered": codes_covered, "total": codes_total, "percent": code_pct},
+        "endpoints": rows,
+    }
+    (out / "coverage-report.json").write_text(json.dumps(report, indent=2))
 
     md = [
         "## Swagger coverage",

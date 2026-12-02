@@ -75,6 +75,9 @@ jobs:
     if: always() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+        with:
+          path: repo
       - uses: actions/download-artifact@v8
         with:
           name: allure-results
@@ -103,6 +106,14 @@ jobs:
         run: |
           npx --yes allure-commandline@2.46.2 generate allure-results -o site --clean
           cp -r swagger-coverage site/coverage
+      - name: Build QA Board
+        run: |
+          python3 repo/scripts/qa_board.py \
+            --config repo/qa-board.json \
+            --coverage swagger-coverage/coverage-report.json \
+            --allure-summary site/widgets/summary.json \
+            --history gh-pages/board/history.json \
+            --out site/board
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

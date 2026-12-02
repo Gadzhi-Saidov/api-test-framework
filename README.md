@@ -9,7 +9,8 @@ It is built the way API testing is organised in real teams: a **reusable test li
 contracts, checks, test data), **thin readable tests**, and **swagger coverage** that shows which endpoints and
 status codes are tested at all.
 
-**Reports:** [Allure report](https://gadzhi-saidov.github.io/api-test-framework/) ·
+**Reports:** [QA Board](https://gadzhi-saidov.github.io/api-test-framework/board/) ·
+[Allure report](https://gadzhi-saidov.github.io/api-test-framework/) ·
 [Swagger coverage](https://gadzhi-saidov.github.io/api-test-framework/coverage/)
 
 ## Stack
@@ -62,6 +63,23 @@ Every request is tracked by its **path template** (`/pet/{petId}`, not `/pet/42`
 - status codes the service returned but **the spec does not document** (contract drift).
 
 The table is published to GitHub Pages and added to the summary of each CI run.
+
+## QA Board
+
+[**QA Board**](https://gadzhi-saidov.github.io/api-test-framework/board/) is the page for managers and clients:
+one screen with operation / status code coverage against the target, test results, the trend across runs,
+the service catalog, coverage by module and an endpoint table with filters (missing codes, not called, not in spec).
+
+It needs **no server and no manual steps**: after every run (push, PR to main, daily schedule) CI runs
+`scripts/qa_board.py`, which merges the coverage report, the Allure summary and the previous `history.json`
+from GitHub Pages, then publishes a static page. Services are listed in [`qa-board.json`](qa-board.json);
+the `key` of a service must match `SERVICE_KEY` of the coverage tracker.
+
+```
+tests ──► coverage tracker ──► swagger_coverage.py ──► coverage-report.json ─┐
+      └─► allure-results ───► allure generate ──────► widgets/summary.json ──┼─► qa_board.py ─► GitHub Pages /board
+                                              previous board/history.json ──┘
+```
 
 ## What is tested
 

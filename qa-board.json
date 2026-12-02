@@ -1,0 +1,17 @@
+{
+  "title": "QA Board",
+  "project": "Swagger Petstore",
+  "repository": "https://github.com/Gadzhi-Saidov/api-test-framework",
+  "allure": "../",
+  "coverage_details": "../coverage/",
+  "coverage_target": 90,
+  "services": [
+    {
+      "key": "petstore",
+      "name": "Petstore API",
+      "description": "Pets, store orders and users (OpenAPI 3)",
+      "env": "Docker stand in CI",
+      "mark": "pet or store or user"
+    }
+  ]
+}

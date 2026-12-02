@@ -87,10 +87,18 @@ def test_delete_user(api):
     check.status_code(api.user.get_user(user.username), 404)
 
 
+@pytest.mark.xfail(
+    strict=True,
+    reason="BUG: DELETE /user/{username} returns 200 for an unknown user, the spec documents 404",
+)
 @allure.story("[DELETE] /user/{username}")
 @allure.title("Deleting an unknown user returns 404")
 @allure.severity(S.MINOR)
-@allure.description("Nothing to delete: 404 Not Found.")
+@allure.tag("known-bug")
+@allure.description(
+    "Spec: 404 'User not found'. Actual: 200 with an empty body, so a client cannot tell "
+    "a successful delete from a typo in the username. Strict xfail: the test turns red once it is fixed."
+)
 def test_delete_unknown_user(api):
     response = api.user.delete_user(f"nobody_{factory.unique_id()}")
 

@@ -74,6 +74,15 @@ The table is published to GitHub Pages and added to the summary of each CI run.
 Positive tests compare the response with the request field by field and validate the full contract;
 negative tests cover 400 / 404 paths. Test data is created through the API in fixtures and cleaned up after.
 
+## Bugs found
+
+| # | Endpoint | Spec says | Service does | Test |
+|---|---|---|---|---|
+| 1 | `DELETE /user/{username}` (unknown user) | 404 User not found | 200, empty body | `test_delete_unknown_user` (strict xfail) |
+
+Known bugs are kept as **strict xfail** tests: the suite stays green, the bug is visible in the report,
+and the test fails as soon as the bug is fixed, reminding to turn it into a regular check.
+
 ## Run locally
 
 ```bash

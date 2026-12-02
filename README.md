@@ -14,6 +14,8 @@ status codes are tested at all.
 [Allure report](https://gadzhi-saidov.github.io/api-test-framework/allure/) ·
 [Swagger coverage](https://gadzhi-saidov.github.io/api-test-framework/coverage/petstore/)
 
+![QA Board](docs/qa-board.png)
+
 ## Stack
 
 Python 3.12 · pytest · httpx · Pydantic v2 · Allure · Faker · pytest-xdist · GitHub Actions · Docker · Ruff
@@ -53,6 +55,8 @@ def test_get_pet(api, created_pet):
 Grouped by **Epic → Feature → `[METHOD] /endpoint`**, every test has severity, tags and a description.
 Inside a test: business step (`Get pet by id 42`) → HTTP step (`[GET] /pet/42`) with **curl**, request, response
 and response body attached (secrets masked) → check steps → the HTTP log of the test.
+
+![Allure report](docs/allure-report.png)
 
 ## Swagger coverage and QA Board
 

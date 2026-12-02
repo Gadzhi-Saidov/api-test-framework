@@ -1,0 +1,18 @@
+{
+  "id": 4324225133825,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kyle-517",
+  "photoUrls": [
+    "https://dummyimage.com/635x132"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lYLr"
+    }
+  ],
+  "status": "available"
+}

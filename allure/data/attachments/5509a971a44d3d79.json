@@ -1,0 +1,18 @@
+{
+  "id": 5295000819490,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Linda-892",
+  "photoUrls": [
+    "https://placekittens.com/561/555"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XMrB"
+    }
+  ],
+  "status": "available"
+}

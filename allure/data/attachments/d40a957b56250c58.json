@@ -1,0 +1,18 @@
+{
+  "id": 3382866721906,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Paul-104",
+  "photoUrls": [
+    "https://picsum.photos/67/286"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qSNd"
+    }
+  ],
+  "status": "available"
+}

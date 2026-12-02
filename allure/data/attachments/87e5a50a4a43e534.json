@@ -1,0 +1,18 @@
+{
+  "id": 4436356164608,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Angela-919",
+  "photoUrls": [
+    "https://dummyimage.com/979x245"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-IHtE"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4240436459750,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Henry-947",
+  "photoUrls": [
+    "https://dummyimage.com/309x61"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Svkk"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5843602550552,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Victoria-689",
+  "photoUrls": [
+    "https://picsum.photos/695/996"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-psPP"
+    }
+  ],
+  "status": "pending"
+}

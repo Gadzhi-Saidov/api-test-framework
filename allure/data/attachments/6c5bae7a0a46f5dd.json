@@ -1,0 +1,18 @@
+{
+  "id": 3439653239488,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ronald-982",
+  "photoUrls": [
+    "https://placekittens.com/564/311"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BvmX"
+    }
+  ],
+  "status": "available"
+}

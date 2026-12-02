@@ -1,0 +1,1 @@
+curl -X GET 'http://localhost:8080/api/v3/user/login?username=qa_davislauren_7837&password=sja4BVdSq9%5EY' -H 'accept: application/json'

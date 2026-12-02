@@ -52,8 +52,10 @@ jobs:
             sleep 2
           done
           echo "Petstore did not start" && exit 1
-      - name: Run tests (4 workers)
-        run: pytest -n 4 --reruns 1 --reruns-delay 2 -v
+      # the suite is parallel-safe (pytest -n 4), but the Petstore demo server returns 500 under
+      # concurrent writes (see "Bugs found" in README), so CI runs it sequentially: ~10 seconds anyway
+      - name: Run tests
+        run: pytest --reruns 1 --reruns-delay 2 -v
       - name: Swagger coverage
         if: always()
         run: |

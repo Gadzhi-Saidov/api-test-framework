@@ -97,6 +97,7 @@ negative tests cover 400 / 404 paths. Test data is created through the API in fi
 | # | Endpoint | Spec says | Service does | Test |
 |---|---|---|---|---|
 | 1 | `DELETE /user/{username}` (unknown user) | 404 User not found | 200, empty body | `test_delete_unknown_user` (strict xfail) |
+| 2 | `POST /pet`, `POST /user` under parallel load (4 clients) | 200 | intermittent 500 "error processing your request" | found by running the suite with `pytest -n 4`; CI runs sequentially until it is fixed |
 
 Known bugs are kept as **strict xfail** tests: the suite stays green, the bug is visible in the report,
 and the test fails as soon as the bug is fixed, reminding to turn it into a regular check.
@@ -126,5 +127,5 @@ docker build -t petstore-tests . && docker run --rm petstore-tests
 The service under test runs in CI as a Docker **service container** (`swaggerapi/petstore3`), so every run gets a
 clean, isolated stand: no shared state with other users of the public demo and no flakiness from its outages.
 
-`lint` (ruff) → `api-tests` (4 parallel workers, one rerun for network flakiness, swagger coverage gate)
+`lint` (ruff) → `api-tests` (sequential because of bug #2, one rerun for network flakiness, swagger coverage gate)
 → `report` (Allure with run history + coverage page to GitHub Pages). Also runs daily on a schedule.

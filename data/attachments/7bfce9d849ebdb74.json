@@ -1,0 +1,18 @@
+{
+  "id": 6134178875631,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jeffrey-470",
+  "photoUrls": [
+    "https://placekittens.com/21/675"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-DfNI"
+    }
+  ],
+  "status": "available"
+}

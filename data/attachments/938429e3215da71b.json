@@ -1,0 +1,18 @@
+{
+  "id": 6393950512046,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Victor-133",
+  "photoUrls": [
+    "https://picsum.photos/261/94"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Kyvz"
+    }
+  ],
+  "status": "available"
+}

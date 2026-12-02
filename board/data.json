@@ -17,12 +17,12 @@
     ]
   },
   "run": {
-    "number": 5,
-    "date": "2026-12-02T12:08:00+00:00",
-    "commit": "515c32b",
+    "number": 6,
+    "date": "2026-12-02T12:10:48+00:00",
+    "commit": "f8698c1",
     "branch": "main",
     "trigger": "push",
-    "url": "https://github.com/Gadzhi-Saidov/api-test-framework/actions/runs/46877907430"
+    "url": "https://github.com/Gadzhi-Saidov/api-test-framework/actions/runs/46878354886"
   },
   "tests": {
     "passed": 40,
@@ -31,7 +31,7 @@
     "skipped": 1,
     "unknown": 0,
     "total": 41,
-    "duration_ms": 596,
+    "duration_ms": 429,
     "pass_rate": 100.0
   },
   "services": [

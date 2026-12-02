@@ -1,0 +1,18 @@
+{
+  "id": 5331996200197,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Maria-217",
+  "photoUrls": [
+    "https://picsum.photos/507/810"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Tkpo"
+    }
+  ],
+  "status": "available"
+}

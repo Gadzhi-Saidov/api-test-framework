@@ -1,0 +1,18 @@
+{
+  "id": 1444099494415,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Todd-995",
+  "photoUrls": [
+    "https://picsum.photos/439/728"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cvOU"
+    }
+  ],
+  "status": "available"
+}

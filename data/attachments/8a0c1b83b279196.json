@@ -1,0 +1,18 @@
+{
+  "id": 8591463506354,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kristin-962",
+  "photoUrls": [
+    "https://dummyimage.com/832x594"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cxxl"
+    }
+  ],
+  "status": "pending"
+}

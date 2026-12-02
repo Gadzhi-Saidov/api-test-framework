@@ -1,0 +1,18 @@
+{
+  "id": 4490363758535,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Shannon-326",
+  "photoUrls": [
+    "https://dummyimage.com/652x203"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AtJG"
+    }
+  ],
+  "status": "available"
+}

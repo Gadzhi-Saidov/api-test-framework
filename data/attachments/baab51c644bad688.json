@@ -1,0 +1,19 @@
+{
+  "id": 4651359957070,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "April-609",
+  "photoUrls": [
+    "https://placekittens.com/688/244",
+    "/tmp/inflector7215611588895634292.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KiHB"
+    }
+  ],
+  "status": "available"
+}

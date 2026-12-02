@@ -1,0 +1,8 @@
+INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/user "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: POST http://localhost:8080/api/v3/user "200 OK" (2 ms)
+INFO     httpx: HTTP Request: PUT http://localhost:8080/api/v3/user/qa_amanda46_4917 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: PUT http://localhost:8080/api/v3/user/qa_amanda46_4917 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/qa_amanda46_4917 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/qa_amanda46_4917 "200 OK" (1 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_amanda46_4917 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_amanda46_4917 "200 OK" (1 ms)

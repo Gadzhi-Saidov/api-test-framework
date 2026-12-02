@@ -1,0 +1,28 @@
+POST http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 177
+content-type: application/json
+
+{
+  "id": 2194900932726,
+  "name": "Kevin-279",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/75/384"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GUey"
+    }
+  ],
+  "status": "available"
+}

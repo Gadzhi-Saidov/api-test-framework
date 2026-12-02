@@ -1,0 +1,18 @@
+{
+  "id": 4504052111296,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Whitney-367",
+  "photoUrls": [
+    "https://dummyimage.com/581x518"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-PfQq"
+    }
+  ],
+  "status": "available"
+}

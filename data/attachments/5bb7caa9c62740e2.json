@@ -1,0 +1,18 @@
+{
+  "id": 3492719244330,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Anita-611",
+  "photoUrls": [
+    "https://picsum.photos/274/144"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xLRp"
+    }
+  ],
+  "status": "available"
+}

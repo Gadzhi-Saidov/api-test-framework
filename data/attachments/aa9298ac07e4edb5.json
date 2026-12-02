@@ -1,0 +1,18 @@
+{
+  "id": 2194900932726,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kevin-279",
+  "photoUrls": [
+    "https://placekittens.com/75/384"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GUey"
+    }
+  ],
+  "status": "available"
+}

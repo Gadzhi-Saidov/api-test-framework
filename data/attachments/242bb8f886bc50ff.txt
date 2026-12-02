@@ -1,1 +1,0 @@
-curl -X DELETE http://localhost:8080/api/v3/pet/7011406775742 -H 'accept: application/json'

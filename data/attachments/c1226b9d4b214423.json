@@ -1,0 +1,18 @@
+{
+  "id": 1023304648078,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kimberly-724",
+  "photoUrls": [
+    "https://picsum.photos/557/708"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-FOCv"
+    }
+  ],
+  "status": "available"
+}

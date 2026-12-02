@@ -1,0 +1,18 @@
+{
+  "id": 114720398208,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Billy-617",
+  "photoUrls": [
+    "https://placekittens.com/598/543"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cmVN"
+    }
+  ],
+  "status": "available"
+}

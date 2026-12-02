@@ -10,21 +10,21 @@ tr.miss{background:#fff5f5} .m{font-weight:700;width:70px} .get{color:#0969da} .
 .ok{background:#dafbe1} .no{background:#ffebe9} .warn{background:#fff8c5} small{color:#59636e}
 </style></head><body>
 <h1>Swagger coverage</h1><div>Spec: <a href="http://localhost:8080/api/v3/openapi.json">http://localhost:8080/api/v3/openapi.json</a></div>
-<div class="kpi"><div><b>100%</b>operations (19/19)</div>
-<div><b>62.5%</b>documented status codes (20/32)</div></div>
+<div class="kpi"><div><b>78.9%</b>operations (15/19)</div>
+<div><b>40.6%</b>documented status codes (13/32)</div></div>
 <table><tr><th>Method</th><th>Path</th><th>Covered</th><th>Not covered</th><th>Not in spec</th><th>Calls</th></tr>
-<tr class='hit'><td class='m put'>PUT</td><td><code>/pet</code><br><small>Update an existing pet</small></td><td><span class="ok">200</span> <span class="ok">404</span></td><td><span class="no">400</span> <span class="no">405</span></td><td>—</td><td>2</td></tr>
-<tr class='hit'><td class='m post'>POST</td><td><code>/pet</code><br><small>Add a new pet to the store</small></td><td><span class="ok">200</span></td><td><span class="no">405</span></td><td><span class="warn">400</span></td><td>20</td></tr>
-<tr class='hit'><td class='m get'>GET</td><td><code>/pet/findByStatus</code><br><small>Finds Pets by status</small></td><td><span class="ok">200</span> <span class="ok">400</span></td><td>—</td><td>—</td><td>5</td></tr>
-<tr class='hit'><td class='m get'>GET</td><td><code>/pet/findByTags</code><br><small>Finds Pets by tags</small></td><td><span class="ok">200</span></td><td><span class="no">400</span></td><td>—</td><td>1</td></tr>
-<tr class='hit'><td class='m get'>GET</td><td><code>/pet/{petId}</code><br><small>Find pet by ID</small></td><td><span class="ok">200</span> <span class="ok">400</span> <span class="ok">404</span></td><td>—</td><td>—</td><td>8</td></tr>
-<tr class='hit'><td class='m post'>POST</td><td><code>/pet/{petId}</code><br><small>Updates a pet in the store with form data</small></td><td>—</td><td><span class="no">405</span></td><td><span class="warn">200</span></td><td>1</td></tr>
-<tr class='hit'><td class='m delete'>DELETE</td><td><code>/pet/{petId}</code><br><small>Deletes a pet</small></td><td><span class="ok">400</span></td><td>—</td><td><span class="warn">200</span></td><td>19</td></tr>
-<tr class='hit'><td class='m post'>POST</td><td><code>/pet/{petId}/uploadImage</code><br><small>uploads an image</small></td><td><span class="ok">200</span></td><td>—</td><td>—</td><td>1</td></tr>
+<tr class='hit'><td class='m put'>PUT</td><td><code>/pet</code><br><small>Update an existing pet</small></td><td>—</td><td><span class="no">200</span> <span class="no">400</span> <span class="no">404</span> <span class="no">405</span></td><td><span class="warn">500</span></td><td>2</td></tr>
+<tr class='hit'><td class='m post'>POST</td><td><code>/pet</code><br><small>Add a new pet to the store</small></td><td><span class="ok">200</span></td><td><span class="no">405</span></td><td><span class="warn">400</span> <span class="warn">500</span></td><td>32</td></tr>
+<tr class='hit'><td class='m get'>GET</td><td><code>/pet/findByStatus</code><br><small>Finds Pets by status</small></td><td><span class="ok">400</span></td><td><span class="no">200</span></td><td><span class="warn">500</span></td><td>7</td></tr>
+<tr class='miss'><td class='m get'>GET</td><td><code>/pet/findByTags</code><br><small>Finds Pets by tags</small></td><td>—</td><td><span class="no">200</span> <span class="no">400</span></td><td>—</td><td>0</td></tr>
+<tr class='hit'><td class='m get'>GET</td><td><code>/pet/{petId}</code><br><small>Find pet by ID</small></td><td><span class="ok">200</span> <span class="ok">400</span> <span class="ok">404</span></td><td>—</td><td><span class="warn">500</span></td><td>6</td></tr>
+<tr class='miss'><td class='m post'>POST</td><td><code>/pet/{petId}</code><br><small>Updates a pet in the store with form data</small></td><td>—</td><td><span class="no">405</span></td><td>—</td><td>0</td></tr>
+<tr class='hit'><td class='m delete'>DELETE</td><td><code>/pet/{petId}</code><br><small>Deletes a pet</small></td><td><span class="ok">400</span></td><td>—</td><td><span class="warn">200</span> <span class="warn">500</span></td><td>7</td></tr>
+<tr class='miss'><td class='m post'>POST</td><td><code>/pet/{petId}/uploadImage</code><br><small>uploads an image</small></td><td>—</td><td><span class="no">200</span></td><td>—</td><td>0</td></tr>
 <tr class='hit'><td class='m get'>GET</td><td><code>/store/inventory</code><br><small>Returns pet inventories by status</small></td><td><span class="ok">200</span></td><td>—</td><td>—</td><td>1</td></tr>
-<tr class='hit'><td class='m post'>POST</td><td><code>/store/order</code><br><small>Place an order for a pet</small></td><td><span class="ok">200</span></td><td><span class="no">405</span></td><td>—</td><td>6</td></tr>
-<tr class='hit'><td class='m get'>GET</td><td><code>/store/order/{orderId}</code><br><small>Find purchase order by ID</small></td><td><span class="ok">200</span> <span class="ok">404</span></td><td><span class="no">400</span></td><td>—</td><td>3</td></tr>
-<tr class='hit'><td class='m delete'>DELETE</td><td><code>/store/order/{orderId}</code><br><small>Delete purchase order by ID</small></td><td><span class="ok">400</span></td><td><span class="no">404</span></td><td><span class="warn">200</span></td><td>7</td></tr>
+<tr class='miss'><td class='m post'>POST</td><td><code>/store/order</code><br><small>Place an order for a pet</small></td><td>—</td><td><span class="no">200</span> <span class="no">405</span></td><td>—</td><td>0</td></tr>
+<tr class='hit'><td class='m get'>GET</td><td><code>/store/order/{orderId}</code><br><small>Find purchase order by ID</small></td><td><span class="ok">404</span></td><td><span class="no">200</span> <span class="no">400</span></td><td>—</td><td>1</td></tr>
+<tr class='hit'><td class='m delete'>DELETE</td><td><code>/store/order/{orderId}</code><br><small>Delete purchase order by ID</small></td><td><span class="ok">400</span></td><td><span class="no">404</span></td><td>—</td><td>1</td></tr>
 <tr class='hit'><td class='m post'>POST</td><td><code>/user</code><br><small>Create user</small></td><td>—</td><td>—</td><td><span class="warn">200</span></td><td>6</td></tr>
 <tr class='hit'><td class='m post'>POST</td><td><code>/user/createWithList</code><br><small>Creates list of users with given input array</small></td><td><span class="ok">200</span></td><td>—</td><td>—</td><td>1</td></tr>
 <tr class='hit'><td class='m get'>GET</td><td><code>/user/login</code><br><small>Logs user into the system</small></td><td><span class="ok">200</span></td><td><span class="no">400</span></td><td>—</td><td>2</td></tr>

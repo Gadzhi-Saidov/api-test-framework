@@ -187,7 +187,7 @@ function codes(list, cls) { return list.map((c) => `<span class="code ${cls}">${
   document.getElementById("kpis").innerHTML = [
     kpi("Operation coverage", ops ? pct(ops.percent) : "—", ops ? `${ops.covered}/${ops.total} operations · target ${target}%` : "no data", ops?.percent, target),
     kpi("Status code coverage", sc ? pct(sc.percent) : "—", sc ? `${sc.covered}/${sc.total} documented responses` : "no data", sc?.percent),
-    kpi("Tests", `${tests.passed}/${tests.total - tests.skipped}`, `pass rate ${pct(tests.pass_rate)} · ${tests.skipped} known bugs / skipped`, tests.pass_rate),
+    kpi("Tests", `${tests.passed}/${tests.total - tests.skipped}`, `pass rate ${pct(tests.pass_rate)} · ${tests.skipped} xfail / skipped`, tests.pass_rate),
     kpi("Failed", tests.failed + tests.broken, tests.failed + tests.broken ? "see the Allure report" : "nothing to triage"),
     kpi("Duration", fmtDur(tests.duration_ms), `trigger: ${esc(run.trigger)} · ${esc(run.branch)}`),
   ].join("");

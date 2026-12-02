@@ -1,0 +1,4 @@
+{
+  "code": 400,
+  "message": "Input error: unable to convert input to io.swagger.petstore.model.Pet"
+}

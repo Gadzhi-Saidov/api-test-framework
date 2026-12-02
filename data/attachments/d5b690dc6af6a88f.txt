@@ -1,0 +1,42 @@
+POST https://petstore3.swagger.io/api/v3/user/createWithList
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 574
+content-type: application/json
+
+[
+  {
+    "id": 289887060460,
+    "username": "qa_geraldortiz_8563",
+    "firstName": "Alyssa",
+    "lastName": "Webb",
+    "email": "fergusongeorge@example.org",
+    "password": "***",
+    "phone": "7961623265667",
+    "userStatus": 1
+  },
+  {
+    "id": 7671622902932,
+    "username": "qa_carloswelch_9508",
+    "firstName": "Amber",
+    "lastName": "Myers",
+    "email": "csimon@example.com",
+    "password": "***",
+    "phone": "5901811478970",
+    "userStatus": 1
+  },
+  {
+    "id": 6654381568948,
+    "username": "qa_royfisher_1454",
+    "firstName": "Jeffrey",
+    "lastName": "Allen",
+    "email": "bowenamanda@example.com",
+    "password": "***",
+    "phone": "2047643198561",
+    "userStatus": 1
+  }
+]

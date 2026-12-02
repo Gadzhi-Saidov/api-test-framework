@@ -1,0 +1,2 @@
+INFO     httpx: HTTP Request: DELETE https://petstore3.swagger.io/api/v3/user/nobody_2833453727877 "HTTP/1.1 500 Internal Server Error"
+INFO     api: HTTP Request: DELETE https://petstore3.swagger.io/api/v3/user/nobody_2833453727877 "500 Internal Server Error" (3 ms)

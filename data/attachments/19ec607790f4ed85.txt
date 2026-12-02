@@ -1,0 +1,7 @@
+GET https://petstore3.swagger.io/api/v3/store/order/2707251297817
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json

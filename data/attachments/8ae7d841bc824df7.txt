@@ -1,0 +1,15 @@
+POST https://petstore3.swagger.io/api/v3/pet
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 52
+content-type: application/json
+
+{
+  "id": 5309747164948,
+  "name": "minimal",
+  "photoUrls": []
+}

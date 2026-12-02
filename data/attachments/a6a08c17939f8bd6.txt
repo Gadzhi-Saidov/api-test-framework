@@ -1,0 +1,28 @@
+POST https://petstore3.swagger.io/api/v3/pet
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 178
+content-type: application/json
+
+{
+  "id": 8438629262024,
+  "name": "James-399",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/360/478"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XfwP"
+    }
+  ],
+  "status": "available"
+}

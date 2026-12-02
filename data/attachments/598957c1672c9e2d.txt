@@ -1,0 +1,10 @@
+curl -X POST https://petstore3.swagger.io/api/v3/user -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 4539525252744,
+  "username": "qa_estradacynthia_3413",
+  "firstName": "Ashley",
+  "lastName": "Moore",
+  "email": "ibaker@example.net",
+  "password": "***",
+  "phone": "1676539594948",
+  "userStatus": 1
+}'

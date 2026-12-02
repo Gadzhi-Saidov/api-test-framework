@@ -1,0 +1,2 @@
+INFO     httpx: HTTP Request: GET https://petstore3.swagger.io/api/v3/store/order/2707251297817 "HTTP/1.1 404 Not Found"
+INFO     api: HTTP Request: GET https://petstore3.swagger.io/api/v3/store/order/2707251297817 "404 Not Found" (4 ms)

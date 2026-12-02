@@ -1,0 +1,18 @@
+curl -X POST https://petstore3.swagger.io/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 1542725008056,
+  "name": "Juan-685",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/68/5"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XQxK"
+    }
+  ],
+  "status": "available"
+}'

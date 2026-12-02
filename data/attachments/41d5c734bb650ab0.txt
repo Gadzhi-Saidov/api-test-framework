@@ -1,0 +1,18 @@
+curl -X POST https://petstore3.swagger.io/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 4144693304122,
+  "name": "William-689",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://dummyimage.com/856x144"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dlOb"
+    }
+  ],
+  "status": "available"
+}'

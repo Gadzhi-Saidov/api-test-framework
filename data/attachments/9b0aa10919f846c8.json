@@ -1,0 +1,4 @@
+{
+  "code": 400,
+  "message": "Input error: query parameter `status value `lost` is not in the allowable values `[available, pending, sold]`"
+}

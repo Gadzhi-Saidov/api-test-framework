@@ -1,0 +1,1 @@
+curl -X DELETE https://petstore3.swagger.io/api/v3/store/order/abc -H 'accept: application/json'

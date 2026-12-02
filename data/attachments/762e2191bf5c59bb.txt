@@ -1,0 +1,28 @@
+PUT https://petstore3.swagger.io/api/v3/pet
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 176
+content-type: application/json
+
+{
+  "id": 2624288816034,
+  "name": "Joshua-990",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://picsum.photos/975/106"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-yjCy"
+    }
+  ],
+  "status": "available"
+}

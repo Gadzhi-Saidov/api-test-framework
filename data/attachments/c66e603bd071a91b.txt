@@ -1,0 +1,1 @@
+curl -X GET 'https://petstore3.swagger.io/api/v3/pet/findByStatus?status=lost' -H 'accept: application/json'

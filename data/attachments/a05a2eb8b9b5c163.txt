@@ -1,0 +1,20 @@
+POST https://petstore3.swagger.io/api/v3/user
+
+host: petstore3.swagger.io
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 193
+content-type: application/json
+
+{
+  "id": 7938340967360,
+  "username": "qa_andrew91_2878",
+  "firstName": "Edward",
+  "lastName": "Parker",
+  "email": "hoffmanmichael@example.net",
+  "password": "***",
+  "phone": "5596865325083",
+  "userStatus": 1
+}

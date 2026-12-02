@@ -1,0 +1,2 @@
+INFO     httpx: HTTP Request: GET https://petstore3.swagger.io/api/v3/user/nobody_3362877375652 "HTTP/1.1 500 Internal Server Error"
+INFO     api: HTTP Request: GET https://petstore3.swagger.io/api/v3/user/nobody_3362877375652 "500 Internal Server Error" (4 ms)

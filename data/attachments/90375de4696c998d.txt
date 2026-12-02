@@ -1,0 +1,11 @@
+POST http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-type: application/json
+content-length: 19
+
+{"name": "broken", 

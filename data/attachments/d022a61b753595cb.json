@@ -1,0 +1,18 @@
+{
+  "id": 1511667503779,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Erik-818",
+  "photoUrls": [
+    "https://placekittens.com/328/905"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-WquS"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5459128646902,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "James-204",
+  "photoUrls": [
+    "https://dummyimage.com/534x755"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rRFB"
+    }
+  ],
+  "status": "available"
+}

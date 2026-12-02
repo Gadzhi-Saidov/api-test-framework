@@ -1,2 +1,0 @@
-INFO     httpx: HTTP Request: DELETE https://petstore3.swagger.io/api/v3/store/order/abc "HTTP/1.1 400 Bad Request"
-INFO     api: HTTP Request: DELETE https://petstore3.swagger.io/api/v3/store/order/abc "400 Bad Request" (3 ms)

@@ -1,0 +1,18 @@
+{
+  "id": 5841696392517,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tracy-378",
+  "photoUrls": [
+    "https://placekittens.com/639/483"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-NGzQ"
+    }
+  ],
+  "status": "available"
+}

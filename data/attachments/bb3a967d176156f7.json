@@ -1,0 +1,18 @@
+{
+  "id": 4835855375080,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Eric-991",
+  "photoUrls": [
+    "https://dummyimage.com/438x938"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-UXcu"
+    }
+  ],
+  "status": "available"
+}

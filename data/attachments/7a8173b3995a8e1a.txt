@@ -1,1 +1,0 @@
-curl -X GET https://petstore3.swagger.io/api/v3/store/order/2707251297817 -H 'accept: application/json'

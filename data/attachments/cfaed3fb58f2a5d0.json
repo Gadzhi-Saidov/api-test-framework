@@ -1,0 +1,18 @@
+{
+  "id": 297902303197,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Nathan-387",
+  "photoUrls": [
+    "https://placekittens.com/937/215"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jHne"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 725375089704,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Robert-149",
+  "photoUrls": [
+    "https://dummyimage.com/92x971"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-iyhB"
+    }
+  ],
+  "status": "pending"
+}

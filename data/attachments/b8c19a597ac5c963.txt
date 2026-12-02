@@ -1,7 +1,0 @@
-GET https://petstore3.swagger.io/api/v3/user/nobody_3362877375652
-
-host: petstore3.swagger.io
-accept-encoding: gzip, deflate
-connection: keep-alive
-user-agent: python-httpx/0.29.0
-accept: application/json

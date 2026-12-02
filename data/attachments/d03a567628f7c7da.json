@@ -1,0 +1,18 @@
+{
+  "id": 3479928852754,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Luis-952",
+  "photoUrls": [
+    "https://dummyimage.com/766x476"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Unko"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,94 @@
+name: API tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *" # daily run: catches regressions of the service, not only of the tests
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install ruff==0.17.6
+      - run: ruff check . && ruff format --check .
+
+  api-tests:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install the test library
+        run: pip install -e ".[dev]"
+      - name: Run tests (4 workers)
+        run: pytest -n 4 --reruns 1 --reruns-delay 2 -v
+      - name: Swagger coverage
+        if: always()
+        run: |
+          python scripts/swagger_coverage.py --min 90
+          cat swagger-coverage/report/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: allure-results
+          path: allure-results
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: swagger-coverage
+          path: swagger-coverage/report
+
+  report:
+    needs: api-tests
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: allure-results
+          path: allure-results
+      - uses: actions/download-artifact@v8
+        with:
+          name: swagger-coverage
+          path: swagger-coverage
+      - name: Keep the history of previous runs (trend graphs)
+        uses: actions/checkout@v7
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: gh-pages
+      - run: |
+          mkdir -p allure-results/history
+          cp -r gh-pages/history/. allure-results/history/ 2>/dev/null || true
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Generate Allure report
+        run: |
+          npx --yes allure-commandline@2.46.2 generate allure-results -o site --clean
+          cp -r swagger-coverage site/coverage
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: site

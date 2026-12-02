@@ -1,0 +1,18 @@
+{
+  "id": 8377588681184,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brandon-910",
+  "photoUrls": [
+    "https://picsum.photos/141/928"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-gwjS"
+    }
+  ],
+  "status": "available"
+}

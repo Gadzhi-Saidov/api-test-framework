@@ -1,0 +1,18 @@
+{
+  "id": 1359586912355,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Renamed",
+  "photoUrls": [
+    "https://picsum.photos/941/890"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lxxu"
+    }
+  ],
+  "status": "sold"
+}

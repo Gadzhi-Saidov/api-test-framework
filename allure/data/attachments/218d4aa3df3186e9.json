@@ -1,0 +1,18 @@
+{
+  "id": 1287965401937,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brianna-293",
+  "photoUrls": [
+    "https://dummyimage.com/741x813"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-VefI"
+    }
+  ],
+  "status": "available"
+}

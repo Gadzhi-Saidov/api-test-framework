@@ -1,0 +1,18 @@
+{
+  "id": 1862918297425,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sara-732",
+  "photoUrls": [
+    "https://picsum.photos/64/303"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BUyN"
+    }
+  ],
+  "status": "available"
+}

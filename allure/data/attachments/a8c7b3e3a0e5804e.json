@@ -1,0 +1,18 @@
+{
+  "id": 4951119237384,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jeremy-358",
+  "photoUrls": [
+    "https://picsum.photos/89/408"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-leKN"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1595049445289,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Steven-184",
+    "photoUrls": [
+      "https://dummyimage.com/261x244"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-Qday"
+      }
+    ],
+    "status": "available"
+  }
+]

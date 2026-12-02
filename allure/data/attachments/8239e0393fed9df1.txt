@@ -1,0 +1,10 @@
+curl -X POST http://localhost:8080/api/v3/user -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 6132658745174,
+  "username": "qa_kprice_9818",
+  "firstName": "Renee",
+  "lastName": "Clark",
+  "email": "navarrodenise@example.net",
+  "password": "***",
+  "phone": "9051496551922",
+  "userStatus": 1
+}'

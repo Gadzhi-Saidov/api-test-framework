@@ -17,12 +17,12 @@
     "allure": "allure/"
   },
   "run": {
-    "number": 7,
-    "date": "2026-12-02T12:20:27+00:00",
+    "number": 8,
+    "date": "2026-12-02T12:22:44+00:00",
     "commit": "edec8c7",
     "branch": "main",
-    "trigger": "push",
-    "url": "https://github.com/Gadzhi-Saidov/api-test-framework/actions/runs/46879934233"
+    "trigger": "workflow_dispatch",
+    "url": "https://github.com/Gadzhi-Saidov/api-test-framework/actions/runs/46880348478"
   },
   "tests": {
     "passed": 40,
@@ -31,7 +31,7 @@
     "skipped": 1,
     "unknown": 0,
     "total": 41,
-    "duration_ms": 396,
+    "duration_ms": 440,
     "pass_rate": 100.0
   },
   "services": [

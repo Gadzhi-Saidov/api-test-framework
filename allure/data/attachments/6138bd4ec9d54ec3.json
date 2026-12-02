@@ -1,0 +1,18 @@
+{
+  "id": 1713639123732,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephen-512",
+  "photoUrls": [
+    "https://dummyimage.com/693x212"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-iSQv"
+    }
+  ],
+  "status": "available"
+}

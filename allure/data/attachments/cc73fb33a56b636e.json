@@ -1,0 +1,18 @@
+{
+  "id": 5129742876872,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mason-746",
+  "photoUrls": [
+    "https://placekittens.com/489/442"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hGcZ"
+    }
+  ],
+  "status": "available"
+}

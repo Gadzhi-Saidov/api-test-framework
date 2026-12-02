@@ -1,0 +1,28 @@
+POST http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 179
+content-type: application/json
+
+{
+  "id": 2001791699625,
+  "name": "Michael-177",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/236/1023"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rSBE"
+    }
+  ],
+  "status": "pending"
+}

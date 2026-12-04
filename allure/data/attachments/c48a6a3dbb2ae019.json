@@ -1,0 +1,18 @@
+{
+  "id": 1484078306127,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Rachel-469",
+  "photoUrls": [
+    "https://dummyimage.com/221x409"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-iKBY"
+    }
+  ],
+  "status": "available"
+}

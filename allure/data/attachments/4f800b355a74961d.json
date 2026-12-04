@@ -1,0 +1,18 @@
+{
+  "id": 3468014013950,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Wesley-560",
+  "photoUrls": [
+    "https://dummyimage.com/81x280"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-LLuu"
+    }
+  ],
+  "status": "available"
+}

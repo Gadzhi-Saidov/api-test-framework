@@ -1,0 +1,18 @@
+{
+  "id": 7635296096640,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lori-746",
+  "photoUrls": [
+    "https://placekittens.com/941/755"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-sTes"
+    }
+  ],
+  "status": "available"
+}

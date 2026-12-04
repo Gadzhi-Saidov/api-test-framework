@@ -1,0 +1,28 @@
+PUT http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 177
+content-type: application/json
+
+{
+  "id": 4870846348288,
+  "name": "Marcus-659",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://picsum.photos/1007/334"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nDVT"
+    }
+  ],
+  "status": "available"
+}

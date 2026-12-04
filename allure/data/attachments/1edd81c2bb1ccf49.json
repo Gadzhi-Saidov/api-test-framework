@@ -1,0 +1,18 @@
+{
+  "id": 6290750488846,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Patricia-451",
+  "photoUrls": [
+    "https://dummyimage.com/1009x815"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mPiu"
+    }
+  ],
+  "status": "available"
+}

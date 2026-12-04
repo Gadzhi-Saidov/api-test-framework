@@ -1,0 +1,18 @@
+{
+  "id": 5573979784945,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Gabriel-655",
+  "photoUrls": [
+    "https://placekittens.com/496/445"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KfWK"
+    }
+  ],
+  "status": "available"
+}

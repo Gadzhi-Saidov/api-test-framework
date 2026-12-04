@@ -1,0 +1,18 @@
+{
+  "id": 809957951254,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Carolyn-250",
+  "photoUrls": [
+    "https://placekittens.com/832/661"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AujD"
+    }
+  ],
+  "status": "available"
+}

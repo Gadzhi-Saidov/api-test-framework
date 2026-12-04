@@ -1,0 +1,19 @@
+{
+  "id": 6529472207355,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brett-166",
+  "photoUrls": [
+    "https://dummyimage.com/643x700",
+    "/tmp/inflector3282522154018075298.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-eXdx"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,20 @@
+PUT http://localhost:8080/api/v3/user/qa_goodgina_7530
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 188
+content-type: application/json
+
+{
+  "id": 4571063044659,
+  "username": "qa_goodgina_7530",
+  "firstName": "Updated",
+  "lastName": "Burnett",
+  "email": "updated@example.com",
+  "password": "***",
+  "phone": "8557135714712",
+  "userStatus": 1
+}

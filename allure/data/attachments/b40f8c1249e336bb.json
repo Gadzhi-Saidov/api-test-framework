@@ -1,0 +1,18 @@
+{
+  "id": 4880136278314,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Elizabeth-716",
+  "photoUrls": [
+    "https://placekittens.com/330/262"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-aiPR"
+    }
+  ],
+  "status": "available"
+}

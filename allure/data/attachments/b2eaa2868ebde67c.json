@@ -1,0 +1,18 @@
+{
+  "id": 4246341831267,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Chad-112",
+  "photoUrls": [
+    "https://picsum.photos/443/815"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Lxce"
+    }
+  ],
+  "status": "available"
+}

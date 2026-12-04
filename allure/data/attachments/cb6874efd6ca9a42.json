@@ -1,0 +1,18 @@
+{
+  "id": 197230175340,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Pamela-737",
+  "photoUrls": [
+    "https://dummyimage.com/96x496"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qhoV"
+    }
+  ],
+  "status": "available"
+}

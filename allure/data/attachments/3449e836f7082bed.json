@@ -1,0 +1,18 @@
+{
+  "id": 5004765547075,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Steven-787",
+  "photoUrls": [
+    "https://picsum.photos/619/213"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fbNJ"
+    }
+  ],
+  "status": "available"
+}

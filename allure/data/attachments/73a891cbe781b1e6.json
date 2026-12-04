@@ -1,0 +1,18 @@
+{
+  "id": 4384514860475,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Hayden-451",
+  "photoUrls": [
+    "https://placekittens.com/870/1"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mcdW"
+    }
+  ],
+  "status": "available"
+}

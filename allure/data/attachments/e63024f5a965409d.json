@@ -1,0 +1,18 @@
+{
+  "id": 1449208064876,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-819",
+  "photoUrls": [
+    "https://dummyimage.com/825x602"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-sDln"
+    }
+  ],
+  "status": "available"
+}

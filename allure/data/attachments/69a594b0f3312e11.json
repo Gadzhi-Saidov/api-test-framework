@@ -1,0 +1,18 @@
+{
+  "id": 7506392018502,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Richard-403",
+  "photoUrls": [
+    "https://picsum.photos/345/16"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vhyD"
+    }
+  ],
+  "status": "available"
+}

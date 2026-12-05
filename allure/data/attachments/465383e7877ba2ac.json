@@ -1,0 +1,18 @@
+{
+  "id": 5373441011797,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jennifer-915",
+  "photoUrls": [
+    "https://dummyimage.com/301x204"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ltgJ"
+    }
+  ],
+  "status": "available"
+}

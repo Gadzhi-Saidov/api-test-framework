@@ -1,0 +1,18 @@
+{
+  "id": 2837577257066,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Abigail-314",
+  "photoUrls": [
+    "https://picsum.photos/127/912"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-UqFL"
+    }
+  ],
+  "status": "pending"
+}

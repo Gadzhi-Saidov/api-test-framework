@@ -1,0 +1,18 @@
+{
+  "id": 65374568197,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Amy-871",
+  "photoUrls": [
+    "https://dummyimage.com/689x522"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-UMkJ"
+    }
+  ],
+  "status": "available"
+}

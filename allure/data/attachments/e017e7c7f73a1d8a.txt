@@ -1,0 +1,18 @@
+curl -X PUT http://localhost:8080/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 273983111009,
+  "name": "Renamed",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/549/704"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZcNe"
+    }
+  ],
+  "status": "sold"
+}'

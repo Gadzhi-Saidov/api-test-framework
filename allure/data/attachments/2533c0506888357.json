@@ -1,0 +1,18 @@
+{
+  "id": 1939911191455,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lisa-424",
+  "photoUrls": [
+    "https://dummyimage.com/70x766"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ebzR"
+    }
+  ],
+  "status": "available"
+}

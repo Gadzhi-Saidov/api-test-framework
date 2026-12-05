@@ -1,0 +1,18 @@
+{
+  "id": 6271907991840,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kristina-194",
+  "photoUrls": [
+    "https://placekittens.com/538/702"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-JpMT"
+    }
+  ],
+  "status": "sold"
+}

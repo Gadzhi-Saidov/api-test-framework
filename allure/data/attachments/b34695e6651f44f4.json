@@ -1,0 +1,18 @@
+{
+  "id": 1539417851719,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brandon-725",
+  "photoUrls": [
+    "https://placekittens.com/927/718"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-APYb"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7943915151090,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Dana-131",
+  "photoUrls": [
+    "https://placekittens.com/879/42"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-RlJp"
+    }
+  ],
+  "status": "available"
+}

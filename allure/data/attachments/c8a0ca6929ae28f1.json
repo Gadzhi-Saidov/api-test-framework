@@ -1,0 +1,18 @@
+{
+  "id": 8110260528036,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mercedes-576",
+  "photoUrls": [
+    "https://placekittens.com/160/722"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-MHbl"
+    }
+  ],
+  "status": "available"
+}

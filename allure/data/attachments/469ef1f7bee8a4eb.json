@@ -1,0 +1,18 @@
+{
+  "id": 8079100829071,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Timothy-869",
+  "photoUrls": [
+    "https://picsum.photos/778/800"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GguN"
+    }
+  ],
+  "status": "sold"
+}

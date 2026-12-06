@@ -1,0 +1,18 @@
+{
+  "id": 7652145109509,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Gregory-137",
+  "photoUrls": [
+    "https://dummyimage.com/757x353"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-HSYa"
+    }
+  ],
+  "status": "available"
+}

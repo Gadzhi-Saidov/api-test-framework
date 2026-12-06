@@ -1,0 +1,18 @@
+{
+  "id": 7814321972371,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jerry-755",
+  "photoUrls": [
+    "https://dummyimage.com/539x552"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-aIAL"
+    }
+  ],
+  "status": "available"
+}

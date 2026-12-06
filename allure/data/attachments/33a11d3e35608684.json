@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2219733373459,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Greg-898",
+    "photoUrls": [
+      "https://picsum.photos/917/169"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-qFaQ"
+      }
+    ],
+    "status": "available"
+  }
+]

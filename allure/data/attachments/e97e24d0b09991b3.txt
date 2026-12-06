@@ -1,0 +1,1 @@
+curl -X GET http://localhost:8080/api/v3/user/nobody_3170223695615 -H 'accept: application/json'

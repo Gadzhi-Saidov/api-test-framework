@@ -1,0 +1,18 @@
+{
+  "id": 935338453228,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Leslie-187",
+  "photoUrls": [
+    "https://dummyimage.com/247x556"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tAFQ"
+    }
+  ],
+  "status": "pending"
+}

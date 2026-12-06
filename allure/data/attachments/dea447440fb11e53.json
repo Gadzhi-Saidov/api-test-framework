@@ -1,0 +1,18 @@
+{
+  "id": 6080162825391,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Renamed",
+  "photoUrls": [
+    "https://placekittens.com/497/256"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XdpP"
+    }
+  ],
+  "status": "sold"
+}

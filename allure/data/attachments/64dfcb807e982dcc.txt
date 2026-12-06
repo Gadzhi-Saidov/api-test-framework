@@ -1,0 +1,1 @@
+curl -X GET http://localhost:8080/api/v3/pet/3757137244003 -H 'accept: application/json'

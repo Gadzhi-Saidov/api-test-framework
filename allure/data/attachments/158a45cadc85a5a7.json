@@ -1,0 +1,18 @@
+{
+  "id": 5307709475958,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Teresa-195",
+  "photoUrls": [
+    "https://dummyimage.com/756x338"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fPRD"
+    }
+  ],
+  "status": "available"
+}

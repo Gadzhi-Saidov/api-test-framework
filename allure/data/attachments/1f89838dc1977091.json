@@ -1,0 +1,18 @@
+{
+  "id": 7424076694841,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Monica-457",
+  "photoUrls": [
+    "https://placekittens.com/331/650"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Eltf"
+    }
+  ],
+  "status": "available"
+}

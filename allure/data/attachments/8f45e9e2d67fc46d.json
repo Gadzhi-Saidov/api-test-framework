@@ -1,0 +1,18 @@
+{
+  "id": 5682493965971,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Olivia-617",
+  "photoUrls": [
+    "https://placekittens.com/871/653"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-uaUC"
+    }
+  ],
+  "status": "available"
+}

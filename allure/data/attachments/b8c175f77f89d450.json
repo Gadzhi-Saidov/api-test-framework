@@ -1,0 +1,18 @@
+{
+  "id": 7672745790499,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Curtis-337",
+  "photoUrls": [
+    "https://placekittens.com/238/826"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GsyF"
+    }
+  ],
+  "status": "available"
+}

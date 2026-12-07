@@ -1,0 +1,18 @@
+{
+  "id": 7578512596730,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Julie-950",
+  "photoUrls": [
+    "https://dummyimage.com/655x651"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KOse"
+    }
+  ],
+  "status": "available"
+}

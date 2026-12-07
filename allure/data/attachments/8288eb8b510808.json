@@ -1,0 +1,18 @@
+{
+  "id": 3317305759675,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Erica-565",
+  "photoUrls": [
+    "https://picsum.photos/582/463"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Siag"
+    }
+  ],
+  "status": "available"
+}

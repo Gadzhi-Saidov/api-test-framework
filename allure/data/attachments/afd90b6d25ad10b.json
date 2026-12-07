@@ -1,0 +1,18 @@
+{
+  "id": 188806922001,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Julie-432",
+  "photoUrls": [
+    "https://dummyimage.com/159x425"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Sqnx"
+    }
+  ],
+  "status": "available"
+}

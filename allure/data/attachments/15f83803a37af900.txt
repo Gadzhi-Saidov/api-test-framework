@@ -1,0 +1,8 @@
+curl -X POST http://localhost:8080/api/v3/store/order -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 221949,
+  "petId": 7146997835564,
+  "quantity": 2,
+  "shipDate": "2026-12-07T17:56:53Z",
+  "status": "placed",
+  "complete": false
+}'

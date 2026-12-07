@@ -1,0 +1,18 @@
+{
+  "id": 7146997835564,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "John-255",
+  "photoUrls": [
+    "https://picsum.photos/79/893"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XNMQ"
+    }
+  ],
+  "status": "available"
+}

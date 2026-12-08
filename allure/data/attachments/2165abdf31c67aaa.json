@@ -1,0 +1,18 @@
+{
+  "id": 1487242858190,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Vanessa-455",
+  "photoUrls": [
+    "https://placekittens.com/220/158"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qwbC"
+    }
+  ],
+  "status": "pending"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7482881472634,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "James-820",
+  "photoUrls": [
+    "https://dummyimage.com/785x870"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EXwl"
+    }
+  ],
+  "status": "available"
+}

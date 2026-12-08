@@ -1,0 +1,18 @@
+{
+  "id": 6243066706397,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Oscar-444",
+  "photoUrls": [
+    "https://picsum.photos/66/997"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EyVr"
+    }
+  ],
+  "status": "available"
+}

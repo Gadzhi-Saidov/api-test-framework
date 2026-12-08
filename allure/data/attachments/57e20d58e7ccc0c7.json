@@ -1,0 +1,18 @@
+{
+  "id": 2732912384959,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jessica-168",
+  "photoUrls": [
+    "https://placekittens.com/262/493"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-YKWe"
+    }
+  ],
+  "status": "available"
+}

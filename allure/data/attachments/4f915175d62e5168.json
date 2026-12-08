@@ -1,0 +1,18 @@
+{
+  "id": 5672473997319,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brenda-866",
+  "photoUrls": [
+    "https://picsum.photos/192/680"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-pmdw"
+    }
+  ],
+  "status": "sold"
+}

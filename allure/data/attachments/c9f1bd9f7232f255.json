@@ -1,0 +1,18 @@
+{
+  "id": 8269968008026,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "John-427",
+  "photoUrls": [
+    "https://picsum.photos/824/707"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-pjQF"
+    }
+  ],
+  "status": "available"
+}

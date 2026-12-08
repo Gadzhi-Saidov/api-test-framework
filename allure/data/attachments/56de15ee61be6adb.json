@@ -1,0 +1,18 @@
+{
+  "id": 1333281699268,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Erin-157",
+  "photoUrls": [
+    "https://placekittens.com/433/250"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rjlv"
+    }
+  ],
+  "status": "available"
+}

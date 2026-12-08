@@ -1,0 +1,18 @@
+{
+  "id": 7082807996349,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kathleen-606",
+  "photoUrls": [
+    "https://placekittens.com/221/621"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-sMbM"
+    }
+  ],
+  "status": "available"
+}

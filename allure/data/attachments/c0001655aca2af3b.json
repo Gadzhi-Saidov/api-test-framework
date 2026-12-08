@@ -1,0 +1,18 @@
+{
+  "id": 3837729319237,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Joshua-950",
+  "photoUrls": [
+    "https://picsum.photos/322/64"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mesg"
+    }
+  ],
+  "status": "available"
+}

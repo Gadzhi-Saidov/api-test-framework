@@ -1,0 +1,2 @@
+INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/pet/findByStatus?status=pending "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: GET http://localhost:8080/api/v3/pet/findByStatus?status=pending "200 OK" (4 ms)

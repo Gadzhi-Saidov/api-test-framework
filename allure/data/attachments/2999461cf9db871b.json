@@ -1,0 +1,18 @@
+{
+  "id": 60157902528,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephanie-770",
+  "photoUrls": [
+    "https://picsum.photos/585/638"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-VvsI"
+    }
+  ],
+  "status": "available"
+}

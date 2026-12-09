@@ -1,0 +1,18 @@
+{
+  "id": 2178598813088,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Susan-495",
+  "photoUrls": [
+    "https://placekittens.com/881/291"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xXiP"
+    }
+  ],
+  "status": "available"
+}

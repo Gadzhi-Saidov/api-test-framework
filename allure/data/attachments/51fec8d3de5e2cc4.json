@@ -1,0 +1,18 @@
+{
+  "id": 8298750556800,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jessica-415",
+  "photoUrls": [
+    "https://picsum.photos/522/720"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nVBu"
+    }
+  ],
+  "status": "available"
+}

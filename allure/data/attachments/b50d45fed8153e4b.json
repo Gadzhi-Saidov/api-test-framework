@@ -1,0 +1,18 @@
+{
+  "id": 2217332742734,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-934",
+  "photoUrls": [
+    "https://placekittens.com/23/903"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vIRl"
+    }
+  ],
+  "status": "available"
+}

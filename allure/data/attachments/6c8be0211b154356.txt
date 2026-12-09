@@ -1,1 +1,0 @@
-curl -X DELETE http://localhost:8080/api/v3/user/nobody_5655681508536 -H 'accept: application/json'

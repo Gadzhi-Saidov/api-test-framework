@@ -1,0 +1,18 @@
+{
+  "id": 3525149558209,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Richard-501",
+  "photoUrls": [
+    "https://placekittens.com/456/851"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AIfo"
+    }
+  ],
+  "status": "available"
+}

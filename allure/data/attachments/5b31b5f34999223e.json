@@ -1,0 +1,18 @@
+{
+  "id": 5127973181396,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Nicholas-913",
+  "photoUrls": [
+    "https://placekittens.com/105/1018"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nufs"
+    }
+  ],
+  "status": "available"
+}

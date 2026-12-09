@@ -1,0 +1,18 @@
+{
+  "id": 6069357114627,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "William-188",
+  "photoUrls": [
+    "https://dummyimage.com/34x875"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fnNx"
+    }
+  ],
+  "status": "sold"
+}

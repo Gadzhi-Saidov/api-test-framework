@@ -1,0 +1,18 @@
+{
+  "id": 2790274521468,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stacie-415",
+  "photoUrls": [
+    "https://dummyimage.com/238x56"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-wIjp"
+    }
+  ],
+  "status": "available"
+}

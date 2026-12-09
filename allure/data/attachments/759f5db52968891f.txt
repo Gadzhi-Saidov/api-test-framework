@@ -1,0 +1,18 @@
+POST http://localhost:8080/api/v3/store/order
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 119
+content-type: application/json
+
+{
+  "id": 514061,
+  "petId": 2790274521468,
+  "quantity": 4,
+  "shipDate": "2026-12-09T19:44:06Z",
+  "status": "approved",
+  "complete": false
+}

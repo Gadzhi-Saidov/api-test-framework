@@ -1,2 +1,0 @@
-INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/nobody_1420170878917 "HTTP/1.1 404 Not Found"
-INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/nobody_1420170878917 "404 Not Found" (3 ms)

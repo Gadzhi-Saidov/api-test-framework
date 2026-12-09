@@ -1,0 +1,10 @@
+200 OK
+
+date: Wed, 09 Dec 2026 19:44:06 GMT
+access-control-allow-origin: *
+access-control-allow-methods: GET, POST, DELETE, PUT
+access-control-allow-headers: Content-Type, api_key, Authorization
+access-control-expose-headers: Content-Disposition
+content-type: application/json
+content-length: 196
+server: Jetty(9.4.9.v20180320)

@@ -1,0 +1,20 @@
+POST http://localhost:8080/api/v3/user
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 196
+content-type: application/json
+
+{
+  "id": 787114870183,
+  "username": "qa_kristenkidd_8964",
+  "firstName": "Regina",
+  "lastName": "Hamilton",
+  "email": "singletonmark@example.net",
+  "password": "***",
+  "phone": "9653978998406",
+  "userStatus": 1
+}

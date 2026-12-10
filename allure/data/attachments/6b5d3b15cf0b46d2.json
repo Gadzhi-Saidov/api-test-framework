@@ -1,0 +1,18 @@
+{
+  "id": 8573219265391,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Travis-761",
+  "photoUrls": [
+    "https://picsum.photos/531/938"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ONjn"
+    }
+  ],
+  "status": "pending"
+}

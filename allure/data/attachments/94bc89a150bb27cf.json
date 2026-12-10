@@ -1,0 +1,18 @@
+{
+  "id": 7951278033698,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Yvette-136",
+  "photoUrls": [
+    "https://dummyimage.com/351x358"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-SVtW"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3788913433825,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Nicholas-302",
+  "photoUrls": [
+    "https://placekittens.com/952/257"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-RSwt"
+    }
+  ],
+  "status": "sold"
+}

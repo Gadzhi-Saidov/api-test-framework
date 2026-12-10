@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2566946200734,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Todd-173",
+    "photoUrls": [
+      "https://placekittens.com/6/1006"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-qaZr"
+      }
+    ],
+    "status": "available"
+  }
+]

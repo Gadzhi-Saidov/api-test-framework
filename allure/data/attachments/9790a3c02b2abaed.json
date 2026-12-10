@@ -1,0 +1,18 @@
+{
+  "id": 7044115673332,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Emily-402",
+  "photoUrls": [
+    "https://dummyimage.com/574x409"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nfIS"
+    }
+  ],
+  "status": "available"
+}

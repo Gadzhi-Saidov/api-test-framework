@@ -1,8 +1,0 @@
-INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/user "HTTP/1.1 200 OK"
-INFO     api: HTTP Request: POST http://localhost:8080/api/v3/user "200 OK" (2 ms)
-INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/login?username=qa_medinalindsey_3477&password=G3N7FuVaw%288%23 "HTTP/1.1 200 OK"
-INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/login?username=qa_medinalindsey_3477&password=G3N7FuVaw%288%23 "200 OK" (3 ms)
-INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/logout "HTTP/1.1 200 OK"
-INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/logout "200 OK" (2 ms)
-INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_medinalindsey_3477 "HTTP/1.1 200 OK"
-INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_medinalindsey_3477 "200 OK" (2 ms)

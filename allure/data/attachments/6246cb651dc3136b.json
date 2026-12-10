@@ -1,0 +1,18 @@
+{
+  "id": 2083509960128,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Connor-286",
+  "photoUrls": [
+    "https://placekittens.com/966/666"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hvCI"
+    }
+  ],
+  "status": "available"
+}

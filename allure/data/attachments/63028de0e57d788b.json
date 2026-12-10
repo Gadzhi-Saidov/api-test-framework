@@ -1,0 +1,18 @@
+{
+  "id": 615680818420,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Anthony-400",
+  "photoUrls": [
+    "https://dummyimage.com/128x670"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xVEI"
+    }
+  ],
+  "status": "available"
+}

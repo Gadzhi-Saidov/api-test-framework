@@ -1,0 +1,18 @@
+{
+  "id": 6776556899227,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Charles-230",
+  "photoUrls": [
+    "https://picsum.photos/190/947"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mzmw"
+    }
+  ],
+  "status": "available"
+}

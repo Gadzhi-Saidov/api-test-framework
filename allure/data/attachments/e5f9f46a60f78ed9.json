@@ -1,0 +1,18 @@
+{
+  "id": 659307377086,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephen-547",
+  "photoUrls": [
+    "https://dummyimage.com/323x199"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kSuM"
+    }
+  ],
+  "status": "available"
+}

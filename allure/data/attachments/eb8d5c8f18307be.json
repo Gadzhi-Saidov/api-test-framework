@@ -1,0 +1,18 @@
+{
+  "id": 5501334932245,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Donald-873",
+  "photoUrls": [
+    "https://picsum.photos/294/321"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GwUX"
+    }
+  ],
+  "status": "available"
+}

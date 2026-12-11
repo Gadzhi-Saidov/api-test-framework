@@ -1,0 +1,18 @@
+{
+  "id": 6994474167118,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Joshua-202",
+  "photoUrls": [
+    "https://picsum.photos/235/946"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nQbA"
+    }
+  ],
+  "status": "available"
+}

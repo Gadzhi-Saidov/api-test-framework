@@ -1,0 +1,18 @@
+{
+  "id": 7836906102721,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Oscar-112",
+  "photoUrls": [
+    "https://picsum.photos/666/492"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jHuz"
+    }
+  ],
+  "status": "available"
+}

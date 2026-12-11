@@ -1,0 +1,18 @@
+{
+  "id": 634881298916,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tammy-632",
+  "photoUrls": [
+    "https://dummyimage.com/993x721"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hbiG"
+    }
+  ],
+  "status": "sold"
+}

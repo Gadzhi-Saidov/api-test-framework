@@ -1,0 +1,18 @@
+{
+  "id": 355325869889,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sara-248",
+  "photoUrls": [
+    "https://picsum.photos/853/726"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-NTGR"
+    }
+  ],
+  "status": "available"
+}

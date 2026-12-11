@@ -262,5 +262,29 @@
         "status_codes": 62.5
       }
     }
+  },
+  {
+    "number": 18,
+    "date": "2026-12-11T22:42:04+00:00",
+    "commit": "b4f84b8",
+    "branch": "main",
+    "trigger": "schedule",
+    "url": "https://github.com/Gadzhi-Saidov/api-test-framework/actions/runs/48891232309",
+    "tests": {
+      "passed": 40,
+      "failed": 0,
+      "broken": 0,
+      "skipped": 1,
+      "unknown": 0,
+      "total": 41,
+      "duration_ms": 410,
+      "pass_rate": 100.0
+    },
+    "coverage": {
+      "petstore": {
+        "operations": 100.0,
+        "status_codes": 62.5
+      }
+    }
   }
 ]

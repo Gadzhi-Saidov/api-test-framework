@@ -1,0 +1,18 @@
+{
+  "id": 3842365823636,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "John-290",
+  "photoUrls": [
+    "https://dummyimage.com/526x535"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KlZZ"
+    }
+  ],
+  "status": "pending"
+}

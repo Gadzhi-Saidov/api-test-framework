@@ -1,0 +1,18 @@
+{
+  "id": 7361389253030,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jennifer-973",
+  "photoUrls": [
+    "https://picsum.photos/272/194"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-JyxC"
+    }
+  ],
+  "status": "available"
+}

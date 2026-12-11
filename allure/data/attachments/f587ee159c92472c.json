@@ -1,0 +1,18 @@
+{
+  "id": 2185052231903,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Gina-352",
+  "photoUrls": [
+    "https://placekittens.com/99/185"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jdSX"
+    }
+  ],
+  "status": "available"
+}

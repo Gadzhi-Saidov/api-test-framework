@@ -1,0 +1,18 @@
+{
+  "id": 6170149960377,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "William-183",
+  "photoUrls": [
+    "https://picsum.photos/944/37"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-FLAH"
+    }
+  ],
+  "status": "available"
+}

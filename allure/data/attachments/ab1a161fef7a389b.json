@@ -1,0 +1,18 @@
+{
+  "id": 6871088419540,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Laura-916",
+  "photoUrls": [
+    "https://placekittens.com/363/197"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZqYs"
+    }
+  ],
+  "status": "available"
+}

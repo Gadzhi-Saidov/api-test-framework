@@ -1,0 +1,18 @@
+{
+  "id": 3950939358017,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lisa-503",
+  "photoUrls": [
+    "https://picsum.photos/492/834"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-swHF"
+    }
+  ],
+  "status": "available"
+}

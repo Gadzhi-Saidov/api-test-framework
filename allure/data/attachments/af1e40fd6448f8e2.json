@@ -1,0 +1,20 @@
+[
+  {
+    "id": 4779518835771,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Melanie-970",
+    "photoUrls": [
+      "https://picsum.photos/762/691"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-MKNt"
+      }
+    ],
+    "status": "available"
+  }
+]

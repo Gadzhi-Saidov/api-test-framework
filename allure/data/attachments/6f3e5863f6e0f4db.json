@@ -1,0 +1,18 @@
+{
+  "id": 4629658771897,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Paul-301",
+  "photoUrls": [
+    "https://placekittens.com/42/900"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-YyIX"
+    }
+  ],
+  "status": "available"
+}

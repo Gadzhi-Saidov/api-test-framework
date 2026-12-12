@@ -1,0 +1,18 @@
+{
+  "id": 6148871361950,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tina-490",
+  "photoUrls": [
+    "https://dummyimage.com/334x123"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-sUPO"
+    }
+  ],
+  "status": "available"
+}

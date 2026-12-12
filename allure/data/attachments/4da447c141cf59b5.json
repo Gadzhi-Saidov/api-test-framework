@@ -1,0 +1,18 @@
+{
+  "id": 2991257431775,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Gerald-455",
+  "photoUrls": [
+    "https://placekittens.com/878/787"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bBHB"
+    }
+  ],
+  "status": "available"
+}

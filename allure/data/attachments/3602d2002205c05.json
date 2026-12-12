@@ -1,0 +1,18 @@
+{
+  "id": 5583412072407,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Dustin-985",
+  "photoUrls": [
+    "https://picsum.photos/240/463"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rrJQ"
+    }
+  ],
+  "status": "available"
+}

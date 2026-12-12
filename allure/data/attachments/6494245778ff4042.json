@@ -1,0 +1,18 @@
+{
+  "id": 6328626158863,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Erica-818",
+  "photoUrls": [
+    "https://dummyimage.com/745x281"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-DSQT"
+    }
+  ],
+  "status": "available"
+}

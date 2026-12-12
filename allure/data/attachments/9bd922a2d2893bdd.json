@@ -1,0 +1,18 @@
+{
+  "id": 1361505305837,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michael-216",
+  "photoUrls": [
+    "https://placekittens.com/213/792"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Fmac"
+    }
+  ],
+  "status": "available"
+}

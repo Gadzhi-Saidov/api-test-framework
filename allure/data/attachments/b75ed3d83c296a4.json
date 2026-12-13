@@ -1,0 +1,18 @@
+{
+  "id": 3192932496278,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Matthew-316",
+  "photoUrls": [
+    "https://placekittens.com/676/782"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-MKaP"
+    }
+  ],
+  "status": "available"
+}

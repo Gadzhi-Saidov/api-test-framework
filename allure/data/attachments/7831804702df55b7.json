@@ -1,0 +1,18 @@
+{
+  "id": 8349304948491,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alyssa-429",
+  "photoUrls": [
+    "https://picsum.photos/819/764"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-OciO"
+    }
+  ],
+  "status": "pending"
+}

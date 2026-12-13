@@ -1,0 +1,18 @@
+{
+  "id": 7833693387551,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Thomas-327",
+  "photoUrls": [
+    "https://picsum.photos/984/240"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hTtT"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7270030773290,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Carmen-890",
+  "photoUrls": [
+    "https://dummyimage.com/863x87"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-MYlp"
+    }
+  ],
+  "status": "available"
+}

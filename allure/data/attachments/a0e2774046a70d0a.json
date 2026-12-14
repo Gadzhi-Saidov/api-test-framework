@@ -1,0 +1,18 @@
+{
+  "id": 6906569750823,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Felicia-634",
+  "photoUrls": [
+    "https://picsum.photos/337/576"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GKZy"
+    }
+  ],
+  "status": "available"
+}

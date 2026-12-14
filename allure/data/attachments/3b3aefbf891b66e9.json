@@ -1,0 +1,18 @@
+{
+  "id": 368088340253,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Caitlin-575",
+  "photoUrls": [
+    "https://placekittens.com/389/65"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hqlV"
+    }
+  ],
+  "status": "available"
+}

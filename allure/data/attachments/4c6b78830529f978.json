@@ -1,0 +1,18 @@
+{
+  "id": 8923473340156,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jasmine-509",
+  "photoUrls": [
+    "https://dummyimage.com/505x635"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-yPfb"
+    }
+  ],
+  "status": "available"
+}

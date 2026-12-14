@@ -1,0 +1,18 @@
+{
+  "id": 8712872391623,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Renamed",
+  "photoUrls": [
+    "https://dummyimage.com/87x317"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qwjG"
+    }
+  ],
+  "status": "sold"
+}

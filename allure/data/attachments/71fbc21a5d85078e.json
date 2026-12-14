@@ -1,0 +1,18 @@
+{
+  "id": 7503520426535,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kelly-274",
+  "photoUrls": [
+    "https://dummyimage.com/189x255"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Onjg"
+    }
+  ],
+  "status": "available"
+}

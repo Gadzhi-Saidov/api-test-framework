@@ -1,0 +1,18 @@
+{
+  "id": 3519336168578,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Vincent-157",
+  "photoUrls": [
+    "https://placekittens.com/104/876"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tGJr"
+    }
+  ],
+  "status": "available"
+}

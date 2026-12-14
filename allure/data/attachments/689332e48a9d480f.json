@@ -1,0 +1,18 @@
+{
+  "id": 1633956447955,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Allison-976",
+  "photoUrls": [
+    "https://picsum.photos/775/540"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AlHy"
+    }
+  ],
+  "status": "available"
+}

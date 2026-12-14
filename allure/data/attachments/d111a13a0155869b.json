@@ -1,0 +1,18 @@
+{
+  "id": 3669161347601,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Marcus-690",
+  "photoUrls": [
+    "https://picsum.photos/710/566"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xKby"
+    }
+  ],
+  "status": "available"
+}

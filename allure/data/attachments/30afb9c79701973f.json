@@ -1,0 +1,18 @@
+{
+  "id": 7635810260930,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brittany-965",
+  "photoUrls": [
+    "https://placekittens.com/175/878"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-gOle"
+    }
+  ],
+  "status": "pending"
+}

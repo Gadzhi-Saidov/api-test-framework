@@ -1,0 +1,18 @@
+{
+  "id": 7195619463867,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Aaron-785",
+  "photoUrls": [
+    "https://picsum.photos/589/159"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Mgaq"
+    }
+  ],
+  "status": "available"
+}

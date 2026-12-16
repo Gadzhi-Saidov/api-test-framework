@@ -1,7 +1,0 @@
-GET http://localhost:8080/api/v3/user/login?username=qa_olivia88_7920&password=%26jUQR%2BMe_474
-
-host: localhost:8080
-accept-encoding: gzip, deflate
-connection: keep-alive
-user-agent: python-httpx/0.29.0
-accept: application/json

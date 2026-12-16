@@ -1,0 +1,18 @@
+{
+  "id": 7343059792555,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Travis-388",
+  "photoUrls": [
+    "https://dummyimage.com/705x113"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kkzX"
+    }
+  ],
+  "status": "available"
+}

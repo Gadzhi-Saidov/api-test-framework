@@ -1,0 +1,18 @@
+{
+  "id": 4454545506037,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lynn-435",
+  "photoUrls": [
+    "https://placekittens.com/915/103"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-paVv"
+    }
+  ],
+  "status": "available"
+}

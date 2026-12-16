@@ -1,0 +1,28 @@
+PUT http://localhost:8080/api/v3/pet
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 171
+content-type: application/json
+
+{
+  "id": 4454545506037,
+  "name": "Renamed",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/915/103"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-paVv"
+    }
+  ],
+  "status": "sold"
+}

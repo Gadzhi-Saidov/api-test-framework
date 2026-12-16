@@ -1,0 +1,32 @@
+curl -X POST http://localhost:8080/api/v3/user/createWithList -H 'accept: application/json' -H 'content-type: application/json' -d '[
+  {
+    "id": 302758304707,
+    "username": "qa_tfigueroa_3339",
+    "firstName": "Sherry",
+    "lastName": "Wallace",
+    "email": "brownsteven@example.com",
+    "password": "***",
+    "phone": "4331588467063",
+    "userStatus": 1
+  },
+  {
+    "id": 7310985842988,
+    "username": "qa_jeremy54_2680",
+    "firstName": "Tim",
+    "lastName": "Cochran",
+    "email": "fordyesenia@example.net",
+    "password": "***",
+    "phone": "6005531092749",
+    "userStatus": 1
+  },
+  {
+    "id": 7070697847769,
+    "username": "qa_millermonica_7052",
+    "firstName": "Sherry",
+    "lastName": "Parrish",
+    "email": "qjohnson@example.org",
+    "password": "***",
+    "phone": "5079991502305",
+    "userStatus": 1
+  }
+]'

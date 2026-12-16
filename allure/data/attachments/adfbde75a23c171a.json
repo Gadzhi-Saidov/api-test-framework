@@ -1,0 +1,18 @@
+{
+  "id": 1074991316785,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "John-359",
+  "photoUrls": [
+    "https://placekittens.com/584/207"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kpXz"
+    }
+  ],
+  "status": "available"
+}

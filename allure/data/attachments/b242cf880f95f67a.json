@@ -1,0 +1,18 @@
+{
+  "id": 8118761822706,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mark-617",
+  "photoUrls": [
+    "https://picsum.photos/824/896"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZSGQ"
+    }
+  ],
+  "status": "available"
+}

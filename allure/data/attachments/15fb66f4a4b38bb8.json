@@ -1,0 +1,18 @@
+{
+  "id": 4353330887083,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Roberto-194",
+  "photoUrls": [
+    "https://dummyimage.com/518x107"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dmWN"
+    }
+  ],
+  "status": "available"
+}

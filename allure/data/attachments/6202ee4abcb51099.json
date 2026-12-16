@@ -1,0 +1,18 @@
+{
+  "id": 3591318002251,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alan-608",
+  "photoUrls": [
+    "https://dummyimage.com/925x342"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tjnQ"
+    }
+  ],
+  "status": "available"
+}

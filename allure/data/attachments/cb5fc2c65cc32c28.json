@@ -1,0 +1,18 @@
+{
+  "id": 537479719733,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ellen-249",
+  "photoUrls": [
+    "https://dummyimage.com/188x303"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-blWJ"
+    }
+  ],
+  "status": "pending"
+}

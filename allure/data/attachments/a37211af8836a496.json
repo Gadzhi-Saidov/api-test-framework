@@ -1,0 +1,18 @@
+{
+  "id": 7091365133717,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mackenzie-339",
+  "photoUrls": [
+    "https://dummyimage.com/173x319"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-CcFZ"
+    }
+  ],
+  "status": "available"
+}

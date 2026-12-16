@@ -1,0 +1,19 @@
+{
+  "id": 2963256012900,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "James-353",
+  "photoUrls": [
+    "https://picsum.photos/545/969",
+    "/tmp/inflector7173152864801070454.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-yInv"
+    }
+  ],
+  "status": "available"
+}

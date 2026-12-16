@@ -1,0 +1,18 @@
+{
+  "id": 2359560436911,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Darlene-900",
+  "photoUrls": [
+    "https://dummyimage.com/165x66"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-zezo"
+    }
+  ],
+  "status": "available"
+}

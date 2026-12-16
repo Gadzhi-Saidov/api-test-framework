@@ -1,0 +1,18 @@
+{
+  "id": 5233849411488,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Juan-940",
+  "photoUrls": [
+    "https://placekittens.com/953/356"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-iBGj"
+    }
+  ],
+  "status": "available"
+}

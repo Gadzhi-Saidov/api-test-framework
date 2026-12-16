@@ -1,0 +1,18 @@
+{
+  "id": 2545565169141,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Samantha-492",
+  "photoUrls": [
+    "https://dummyimage.com/408x685"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qyip"
+    }
+  ],
+  "status": "available"
+}

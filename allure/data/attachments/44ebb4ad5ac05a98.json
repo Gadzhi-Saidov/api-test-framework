@@ -1,0 +1,18 @@
+{
+  "id": 5951745926686,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michele-653",
+  "photoUrls": [
+    "https://placekittens.com/857/390"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KMYt"
+    }
+  ],
+  "status": "available"
+}

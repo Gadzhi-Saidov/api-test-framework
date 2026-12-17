@@ -1,0 +1,18 @@
+{
+  "id": 6814629536306,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-788",
+  "photoUrls": [
+    "https://picsum.photos/762/299"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bQyI"
+    }
+  ],
+  "status": "available"
+}

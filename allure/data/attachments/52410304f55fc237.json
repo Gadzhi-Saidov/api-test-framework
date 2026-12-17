@@ -1,0 +1,18 @@
+{
+  "id": 7769752272216,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mathew-849",
+  "photoUrls": [
+    "https://dummyimage.com/661x994"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vHBR"
+    }
+  ],
+  "status": "pending"
+}

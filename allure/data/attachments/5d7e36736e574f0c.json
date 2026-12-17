@@ -1,0 +1,18 @@
+{
+  "id": 2022672570993,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Aaron-444",
+  "photoUrls": [
+    "https://placekittens.com/956/593"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-aAfR"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6759881958975,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Leah-213",
+  "photoUrls": [
+    "https://dummyimage.com/28x108"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-SgYw"
+    }
+  ],
+  "status": "available"
+}

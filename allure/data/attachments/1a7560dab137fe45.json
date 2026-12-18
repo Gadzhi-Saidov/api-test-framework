@@ -1,0 +1,18 @@
+{
+  "id": 2840065263645,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Veronica-199",
+  "photoUrls": [
+    "https://dummyimage.com/1019x324"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-UkRH"
+    }
+  ],
+  "status": "available"
+}

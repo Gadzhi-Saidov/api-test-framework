@@ -1,0 +1,18 @@
+{
+  "id": 2449232318818,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Laura-243",
+  "photoUrls": [
+    "https://placekittens.com/648/986"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-DTux"
+    }
+  ],
+  "status": "available"
+}

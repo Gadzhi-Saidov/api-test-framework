@@ -1,0 +1,18 @@
+{
+  "id": 2612883721565,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Adam-284",
+  "photoUrls": [
+    "https://picsum.photos/611/401"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-uzGx"
+    }
+  ],
+  "status": "available"
+}

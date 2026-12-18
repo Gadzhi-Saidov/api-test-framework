@@ -1,0 +1,18 @@
+{
+  "id": 7064908541375,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Rachel-971",
+  "photoUrls": [
+    "https://placekittens.com/864/937"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dITa"
+    }
+  ],
+  "status": "available"
+}

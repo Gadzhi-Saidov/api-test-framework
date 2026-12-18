@@ -1,0 +1,18 @@
+{
+  "id": 1059972886185,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Andrew-243",
+  "photoUrls": [
+    "https://picsum.photos/306/455"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EXKP"
+    }
+  ],
+  "status": "available"
+}

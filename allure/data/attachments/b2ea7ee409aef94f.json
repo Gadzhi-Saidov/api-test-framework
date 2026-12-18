@@ -1,0 +1,18 @@
+{
+  "id": 1959929135544,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alexandra-829",
+  "photoUrls": [
+    "https://picsum.photos/357/510"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-LcdO"
+    }
+  ],
+  "status": "available"
+}

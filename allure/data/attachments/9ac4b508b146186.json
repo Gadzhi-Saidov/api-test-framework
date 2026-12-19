@@ -1,0 +1,18 @@
+{
+  "id": 323419915165,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Adam-345",
+  "photoUrls": [
+    "https://placekittens.com/931/616"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xdQp"
+    }
+  ],
+  "status": "available"
+}

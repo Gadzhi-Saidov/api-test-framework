@@ -1,0 +1,42 @@
+POST http://localhost:8080/api/v3/user/createWithList
+
+host: localhost:8080
+accept-encoding: gzip, deflate
+connection: keep-alive
+user-agent: python-httpx/0.29.0
+accept: application/json
+content-length: 565
+content-type: application/json
+
+[
+  {
+    "id": 7242613537765,
+    "username": "qa_spatton_8017",
+    "firstName": "Kiara",
+    "lastName": "Reese",
+    "email": "samuel82@example.org",
+    "password": "***",
+    "phone": "2294617050587",
+    "userStatus": 1
+  },
+  {
+    "id": 5080971757900,
+    "username": "qa_martintara_6928",
+    "firstName": "Justin",
+    "lastName": "Hansen",
+    "email": "stevehansen@example.com",
+    "password": "***",
+    "phone": "8446779967822",
+    "userStatus": 1
+  },
+  {
+    "id": 1487647460682,
+    "username": "qa_njenkins_1589",
+    "firstName": "Marie",
+    "lastName": "Lewis",
+    "email": "travis42@example.net",
+    "password": "***",
+    "phone": "3081812020095",
+    "userStatus": 1
+  }
+]

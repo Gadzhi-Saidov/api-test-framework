@@ -1,0 +1,18 @@
+{
+  "id": 1464145754721,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Amanda-425",
+  "photoUrls": [
+    "https://picsum.photos/780/606"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EKxR"
+    }
+  ],
+  "status": "available"
+}

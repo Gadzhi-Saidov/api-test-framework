@@ -1,0 +1,18 @@
+{
+  "id": 8180804901313,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Christopher-395",
+  "photoUrls": [
+    "https://dummyimage.com/786x400"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kqlV"
+    }
+  ],
+  "status": "available"
+}

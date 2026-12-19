@@ -1,0 +1,18 @@
+{
+  "id": 6365785759858,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Julia-292",
+  "photoUrls": [
+    "https://picsum.photos/813/558"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-elgR"
+    }
+  ],
+  "status": "available"
+}

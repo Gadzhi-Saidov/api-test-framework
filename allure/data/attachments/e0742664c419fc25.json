@@ -1,0 +1,18 @@
+{
+  "id": 7917214296826,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Paul-723",
+  "photoUrls": [
+    "https://placekittens.com/141/199"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-aEGy"
+    }
+  ],
+  "status": "available"
+}

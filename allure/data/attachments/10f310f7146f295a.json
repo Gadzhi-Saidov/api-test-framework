@@ -1,0 +1,18 @@
+{
+  "id": 8201395036333,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Christine-658",
+  "photoUrls": [
+    "https://placekittens.com/887/174"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZKgQ"
+    }
+  ],
+  "status": "available"
+}

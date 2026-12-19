@@ -1,0 +1,18 @@
+{
+  "id": 6880669452591,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Connie-579",
+  "photoUrls": [
+    "https://dummyimage.com/623x363"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-NKRZ"
+    }
+  ],
+  "status": "available"
+}

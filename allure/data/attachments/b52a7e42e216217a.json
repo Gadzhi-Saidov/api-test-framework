@@ -1,0 +1,19 @@
+{
+  "id": 6245947039458,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kenneth-251",
+  "photoUrls": [
+    "https://dummyimage.com/821x915",
+    "/tmp/inflector7277034162227720952.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZQBk"
+    }
+  ],
+  "status": "available"
+}

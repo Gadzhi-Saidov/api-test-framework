@@ -1,0 +1,18 @@
+{
+  "id": 3840827347663,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Wesley-602",
+  "photoUrls": [
+    "https://picsum.photos/459/948"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-VfIt"
+    }
+  ],
+  "status": "available"
+}

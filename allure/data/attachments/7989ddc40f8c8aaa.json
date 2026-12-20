@@ -1,0 +1,18 @@
+{
+  "id": 7447941972380,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lindsay-184",
+  "photoUrls": [
+    "https://picsum.photos/135/731"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-OQeq"
+    }
+  ],
+  "status": "available"
+}

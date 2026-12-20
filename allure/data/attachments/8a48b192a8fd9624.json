@@ -1,0 +1,18 @@
+{
+  "id": 3659668718903,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michael-432",
+  "photoUrls": [
+    "https://dummyimage.com/7x198"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Sxxe"
+    }
+  ],
+  "status": "available"
+}

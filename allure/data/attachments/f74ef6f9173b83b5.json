@@ -1,0 +1,18 @@
+{
+  "id": 5798648952239,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Andrew-375",
+  "photoUrls": [
+    "https://placekittens.com/838/823"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-CIFv"
+    }
+  ],
+  "status": "available"
+}

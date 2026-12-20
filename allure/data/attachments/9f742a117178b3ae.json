@@ -1,0 +1,18 @@
+{
+  "id": 6421897959236,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Julie-246",
+  "photoUrls": [
+    "https://dummyimage.com/973x986"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-nDVq"
+    }
+  ],
+  "status": "available"
+}

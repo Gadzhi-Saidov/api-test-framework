@@ -1,0 +1,18 @@
+{
+  "id": 8149241983326,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Eric-116",
+  "photoUrls": [
+    "https://picsum.photos/800/571"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-RzLm"
+    }
+  ],
+  "status": "available"
+}

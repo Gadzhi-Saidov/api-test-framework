@@ -1,0 +1,18 @@
+{
+  "id": 1771574189255,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Anthony-992",
+  "photoUrls": [
+    "https://dummyimage.com/964x818"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-iNla"
+    }
+  ],
+  "status": "available"
+}

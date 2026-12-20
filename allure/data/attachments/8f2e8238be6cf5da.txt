@@ -1,0 +1,18 @@
+curl -X POST http://localhost:8080/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 7055664290714,
+  "name": "Brett-792",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://picsum.photos/149/204"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jVRt"
+    }
+  ],
+  "status": "pending"
+}'

@@ -1,0 +1,18 @@
+{
+  "id": 2022895590697,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Cathy-436",
+  "photoUrls": [
+    "https://picsum.photos/577/836"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-wxlA"
+    }
+  ],
+  "status": "available"
+}

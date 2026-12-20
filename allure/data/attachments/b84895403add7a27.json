@@ -1,0 +1,18 @@
+{
+  "id": 932856111908,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Manuel-271",
+  "photoUrls": [
+    "https://dummyimage.com/980x765"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-KTmk"
+    }
+  ],
+  "status": "available"
+}

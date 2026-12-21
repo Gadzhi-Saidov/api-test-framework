@@ -1,0 +1,18 @@
+{
+  "id": 3674672548006,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Todd-273",
+  "photoUrls": [
+    "https://dummyimage.com/833x461"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jqgW"
+    }
+  ],
+  "status": "available"
+}

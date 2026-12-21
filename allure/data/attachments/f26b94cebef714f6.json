@@ -1,0 +1,18 @@
+{
+  "id": 707721651520,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jessica-447",
+  "photoUrls": [
+    "https://placekittens.com/623/857"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-amXR"
+    }
+  ],
+  "status": "available"
+}

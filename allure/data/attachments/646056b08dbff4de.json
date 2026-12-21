@@ -1,0 +1,19 @@
+{
+  "id": 8914678190479,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Mark-266",
+  "photoUrls": [
+    "https://picsum.photos/570/201",
+    "/tmp/inflector5288133798530670484.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vXzl"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 7302556640126,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Gary-143",
+  "photoUrls": [
+    "https://picsum.photos/267/434"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Btts"
+    }
+  ],
+  "status": "sold"
+}

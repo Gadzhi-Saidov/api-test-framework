@@ -1,0 +1,18 @@
+{
+  "id": 1897526482966,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jenny-418",
+  "photoUrls": [
+    "https://dummyimage.com/38x678"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-MfSc"
+    }
+  ],
+  "status": "available"
+}

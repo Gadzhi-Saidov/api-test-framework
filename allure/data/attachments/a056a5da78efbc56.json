@@ -1,0 +1,18 @@
+{
+  "id": 6371219562676,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Edward-668",
+  "photoUrls": [
+    "https://dummyimage.com/56x106"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-emeG"
+    }
+  ],
+  "status": "pending"
+}

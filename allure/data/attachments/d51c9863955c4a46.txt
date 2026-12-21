@@ -1,0 +1,14 @@
+INFO     httpx: HTTP Request: POST http://localhost:8080/api/v3/user/createWithList "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: POST http://localhost:8080/api/v3/user/createWithList "200 OK" (6 ms)
+INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/qa_hjohnson_7612 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/qa_hjohnson_7612 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_hjohnson_7612 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_hjohnson_7612 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/qa_lorrainewagner_3238 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/qa_lorrainewagner_3238 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_lorrainewagner_3238 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_lorrainewagner_3238 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: GET http://localhost:8080/api/v3/user/qa_edwardsmaria_5251 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: GET http://localhost:8080/api/v3/user/qa_edwardsmaria_5251 "200 OK" (2 ms)
+INFO     httpx: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_edwardsmaria_5251 "HTTP/1.1 200 OK"
+INFO     api: HTTP Request: DELETE http://localhost:8080/api/v3/user/qa_edwardsmaria_5251 "200 OK" (1 ms)

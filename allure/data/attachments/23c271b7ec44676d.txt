@@ -1,0 +1,18 @@
+curl -X POST http://localhost:8080/api/v3/pet -H 'accept: application/json' -H 'content-type: application/json' -d '{
+  "id": 3232461931210,
+  "name": "Joel-339",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrls": [
+    "https://placekittens.com/98/562"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mypR"
+    }
+  ],
+  "status": "available"
+}'

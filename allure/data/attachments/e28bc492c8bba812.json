@@ -1,0 +1,18 @@
+{
+  "id": 1067476398387,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brian-519",
+  "photoUrls": [
+    "https://placekittens.com/17/761"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BMuI"
+    }
+  ],
+  "status": "available"
+}

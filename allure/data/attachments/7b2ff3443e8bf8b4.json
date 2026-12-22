@@ -1,0 +1,18 @@
+{
+  "id": 6563927584414,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Carrie-711",
+  "photoUrls": [
+    "https://dummyimage.com/884x872"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-gawr"
+    }
+  ],
+  "status": "available"
+}

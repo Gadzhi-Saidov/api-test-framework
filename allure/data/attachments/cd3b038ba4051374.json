@@ -1,0 +1,18 @@
+{
+  "id": 2729510824669,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Warren-795",
+  "photoUrls": [
+    "https://picsum.photos/698/897"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-SuGZ"
+    }
+  ],
+  "status": "available"
+}

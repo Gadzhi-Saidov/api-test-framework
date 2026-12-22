@@ -1,0 +1,18 @@
+{
+  "id": 519280564519,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Summer-257",
+  "photoUrls": [
+    "https://dummyimage.com/713x33"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-QUAe"
+    }
+  ],
+  "status": "available"
+}

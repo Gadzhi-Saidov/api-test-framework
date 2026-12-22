@@ -1,0 +1,18 @@
+{
+  "id": 7404979748002,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Barbara-453",
+  "photoUrls": [
+    "https://placekittens.com/46/1009"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Pcul"
+    }
+  ],
+  "status": "available"
+}

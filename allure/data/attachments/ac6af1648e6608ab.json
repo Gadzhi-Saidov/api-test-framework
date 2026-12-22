@@ -1,0 +1,18 @@
+{
+  "id": 6152219908713,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-493",
+  "photoUrls": [
+    "https://placekittens.com/180/1024"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tabe"
+    }
+  ],
+  "status": "available"
+}

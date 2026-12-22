@@ -1,0 +1,18 @@
+{
+  "id": 6107398525970,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kathleen-219",
+  "photoUrls": [
+    "https://picsum.photos/13/905"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZWNp"
+    }
+  ],
+  "status": "available"
+}

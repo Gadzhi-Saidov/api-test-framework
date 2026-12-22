@@ -1,0 +1,18 @@
+{
+  "id": 8905772871806,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jacob-267",
+  "photoUrls": [
+    "https://placekittens.com/655/429"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bWDE"
+    }
+  ],
+  "status": "sold"
+}

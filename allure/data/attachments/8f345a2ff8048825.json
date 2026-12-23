@@ -1,0 +1,32 @@
+[
+  {
+    "id": 5109710298985,
+    "username": "qa_steven78_4712",
+    "firstName": "Sean",
+    "lastName": "Lynch",
+    "email": "steven62@example.com",
+    "password": "***",
+    "phone": "2768956471195",
+    "userStatus": 1
+  },
+  {
+    "id": 7656134232350,
+    "username": "qa_russelllaura_6337",
+    "firstName": "Anthony",
+    "lastName": "Reyes",
+    "email": "melissacollier@example.com",
+    "password": "***",
+    "phone": "7162435860997",
+    "userStatus": 1
+  },
+  {
+    "id": 2371251311500,
+    "username": "qa_mezabryan_4301",
+    "firstName": "Krista",
+    "lastName": "Richards",
+    "email": "burkemelissa@example.com",
+    "password": "***",
+    "phone": "4467806697099",
+    "userStatus": 1
+  }
+]

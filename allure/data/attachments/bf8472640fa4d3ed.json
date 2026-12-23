@@ -1,0 +1,18 @@
+{
+  "id": 8421787748595,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "James-714",
+  "photoUrls": [
+    "https://picsum.photos/222/444"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-gflI"
+    }
+  ],
+  "status": "available"
+}

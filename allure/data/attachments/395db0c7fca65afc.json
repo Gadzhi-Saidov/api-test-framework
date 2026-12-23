@@ -1,0 +1,18 @@
+{
+  "id": 4600512489486,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Nicole-807",
+  "photoUrls": [
+    "https://placekittens.com/936/565"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BsUm"
+    }
+  ],
+  "status": "available"
+}

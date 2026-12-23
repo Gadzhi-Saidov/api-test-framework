@@ -1,0 +1,18 @@
+{
+  "id": 621303921386,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Pamela-168",
+  "photoUrls": [
+    "https://picsum.photos/67/431"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Wgkf"
+    }
+  ],
+  "status": "available"
+}

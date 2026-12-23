@@ -1,0 +1,18 @@
+{
+  "id": 5105514984091,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Teresa-186",
+  "photoUrls": [
+    "https://picsum.photos/996/101"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EKfB"
+    }
+  ],
+  "status": "available"
+}

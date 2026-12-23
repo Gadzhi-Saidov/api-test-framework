@@ -1,0 +1,18 @@
+{
+  "id": 331106756444,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michael-635",
+  "photoUrls": [
+    "https://picsum.photos/790/81"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-xyTj"
+    }
+  ],
+  "status": "available"
+}

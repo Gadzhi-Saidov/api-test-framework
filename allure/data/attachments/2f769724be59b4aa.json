@@ -1,0 +1,18 @@
+{
+  "id": 6938213159527,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tammy-218",
+  "photoUrls": [
+    "https://picsum.photos/421/716"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kQdo"
+    }
+  ],
+  "status": "available"
+}

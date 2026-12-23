@@ -1,0 +1,18 @@
+{
+  "id": 4780795516618,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Eric-981",
+  "photoUrls": [
+    "https://placekittens.com/72/493"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lwlo"
+    }
+  ],
+  "status": "available"
+}

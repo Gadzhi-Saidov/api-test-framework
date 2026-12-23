@@ -1,0 +1,18 @@
+{
+  "id": 6593167348531,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Theresa-657",
+  "photoUrls": [
+    "https://picsum.photos/390/705"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mdtF"
+    }
+  ],
+  "status": "available"
+}

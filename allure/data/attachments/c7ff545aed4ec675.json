@@ -1,0 +1,18 @@
+{
+  "id": 3820080735939,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Robert-331",
+  "photoUrls": [
+    "https://picsum.photos/136/486"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-wXps"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 8731130342768,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Katie-488",
+  "photoUrls": [
+    "https://placekittens.com/403/757"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EQGw"
+    }
+  ],
+  "status": "sold"
+}

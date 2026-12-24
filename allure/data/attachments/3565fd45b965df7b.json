@@ -1,0 +1,18 @@
+{
+  "id": 6068960022923,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Robert-156",
+  "photoUrls": [
+    "https://dummyimage.com/739x184"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-stux"
+    }
+  ],
+  "status": "available"
+}

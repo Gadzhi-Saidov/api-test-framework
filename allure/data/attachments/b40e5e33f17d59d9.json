@@ -1,0 +1,18 @@
+{
+  "id": 927633888257,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Samantha-136",
+  "photoUrls": [
+    "https://dummyimage.com/14x731"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZUIR"
+    }
+  ],
+  "status": "available"
+}

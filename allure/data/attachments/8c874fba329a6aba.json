@@ -1,0 +1,18 @@
+{
+  "id": 2095121064646,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kelly-814",
+  "photoUrls": [
+    "https://placekittens.com/36/316"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-QhfB"
+    }
+  ],
+  "status": "available"
+}

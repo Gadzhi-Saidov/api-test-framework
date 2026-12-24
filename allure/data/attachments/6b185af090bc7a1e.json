@@ -1,0 +1,18 @@
+{
+  "id": 7200128100183,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Donna-983",
+  "photoUrls": [
+    "https://dummyimage.com/551x733"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-JlRr"
+    }
+  ],
+  "status": "available"
+}

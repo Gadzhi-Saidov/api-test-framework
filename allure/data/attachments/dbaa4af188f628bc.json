@@ -1,0 +1,18 @@
+{
+  "id": 657978773027,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-127",
+  "photoUrls": [
+    "https://placekittens.com/246/878"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-zEMp"
+    }
+  ],
+  "status": "available"
+}

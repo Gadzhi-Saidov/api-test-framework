@@ -1,0 +1,18 @@
+{
+  "id": 3493668187324,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Rebecca-316",
+  "photoUrls": [
+    "https://picsum.photos/271/453"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BcQI"
+    }
+  ],
+  "status": "pending"
+}

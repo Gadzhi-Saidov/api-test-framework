@@ -1,0 +1,18 @@
+{
+  "id": 5263143531165,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Benjamin-667",
+  "photoUrls": [
+    "https://dummyimage.com/136x1010"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AKUk"
+    }
+  ],
+  "status": "available"
+}

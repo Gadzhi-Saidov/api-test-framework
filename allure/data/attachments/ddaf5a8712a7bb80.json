@@ -1,0 +1,18 @@
+{
+  "id": 8784618258961,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Robert-562",
+  "photoUrls": [
+    "https://placekittens.com/736/612"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZaLh"
+    }
+  ],
+  "status": "available"
+}

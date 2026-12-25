@@ -1,0 +1,18 @@
+{
+  "id": 8628976631845,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Diana-198",
+  "photoUrls": [
+    "https://placekittens.com/410/959"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dOED"
+    }
+  ],
+  "status": "available"
+}

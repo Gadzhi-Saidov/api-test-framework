@@ -1,0 +1,18 @@
+{
+  "id": 5391337140474,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Brooke-626",
+  "photoUrls": [
+    "https://picsum.photos/642/1022"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-TtSp"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,19 @@
+{
+  "id": 7824201514910,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alyssa-263",
+  "photoUrls": [
+    "https://dummyimage.com/981x732",
+    "/tmp/inflector1640925326140721144.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qHOM"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 8534701956061,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lauren-707",
+  "photoUrls": [
+    "https://dummyimage.com/830x837"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EwiP"
+    }
+  ],
+  "status": "available"
+}

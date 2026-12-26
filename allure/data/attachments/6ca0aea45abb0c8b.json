@@ -1,0 +1,18 @@
+{
+  "id": 1372179921511,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lisa-403",
+  "photoUrls": [
+    "https://placekittens.com/108/151"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-WzRt"
+    }
+  ],
+  "status": "available"
+}

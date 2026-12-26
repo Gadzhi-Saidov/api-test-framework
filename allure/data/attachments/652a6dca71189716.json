@@ -1,0 +1,18 @@
+{
+  "id": 4033454337475,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Wendy-743",
+  "photoUrls": [
+    "https://dummyimage.com/523x10"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-fmsB"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 6332696235324,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ronald-116",
+  "photoUrls": [
+    "https://dummyimage.com/445x842"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-dNQJ"
+    }
+  ],
+  "status": "available"
+}

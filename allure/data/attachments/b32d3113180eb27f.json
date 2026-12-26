@@ -1,0 +1,18 @@
+{
+  "id": 6013737158253,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Anna-890",
+  "photoUrls": [
+    "https://dummyimage.com/435x661"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GYJH"
+    }
+  ],
+  "status": "available"
+}

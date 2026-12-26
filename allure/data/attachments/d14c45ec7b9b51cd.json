@@ -1,0 +1,18 @@
+{
+  "id": 6665887868861,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Emily-298",
+  "photoUrls": [
+    "https://dummyimage.com/146x465"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cllP"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 3612931138270,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ashley-639",
+  "photoUrls": [
+    "https://placekittens.com/149/982"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-JaTK"
+    }
+  ],
+  "status": "available"
+}

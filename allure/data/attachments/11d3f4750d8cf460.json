@@ -1,0 +1,18 @@
+{
+  "id": 551116773510,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Tammy-170",
+  "photoUrls": [
+    "https://dummyimage.com/91x540"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-IXEp"
+    }
+  ],
+  "status": "pending"
+}

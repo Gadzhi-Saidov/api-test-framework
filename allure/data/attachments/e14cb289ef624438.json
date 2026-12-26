@@ -1,0 +1,19 @@
+{
+  "id": 8193724262987,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "William-720",
+  "photoUrls": [
+    "https://placekittens.com/820/659",
+    "/tmp/inflector8493849233416454375.tmp"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bdtN"
+    }
+  ],
+  "status": "available"
+}

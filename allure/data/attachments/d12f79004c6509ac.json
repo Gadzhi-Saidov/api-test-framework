@@ -1,0 +1,18 @@
+{
+  "id": 7550498467887,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Laurie-872",
+  "photoUrls": [
+    "https://dummyimage.com/950x281"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-IIES"
+    }
+  ],
+  "status": "available"
+}

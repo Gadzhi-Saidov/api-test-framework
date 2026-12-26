@@ -1,0 +1,18 @@
+{
+  "id": 8830854935421,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ruben-192",
+  "photoUrls": [
+    "https://picsum.photos/995/158"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-jCsq"
+    }
+  ],
+  "status": "available"
+}

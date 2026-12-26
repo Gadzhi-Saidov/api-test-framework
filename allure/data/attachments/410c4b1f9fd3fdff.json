@@ -1,0 +1,18 @@
+{
+  "id": 8415501870784,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alan-722",
+  "photoUrls": [
+    "https://placekittens.com/32/524"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rWQI"
+    }
+  ],
+  "status": "available"
+}

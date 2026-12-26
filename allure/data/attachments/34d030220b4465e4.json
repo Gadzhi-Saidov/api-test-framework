@@ -1,0 +1,18 @@
+{
+  "id": 2844458257996,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Russell-866",
+  "photoUrls": [
+    "https://placekittens.com/779/667"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qqfC"
+    }
+  ],
+  "status": "available"
+}

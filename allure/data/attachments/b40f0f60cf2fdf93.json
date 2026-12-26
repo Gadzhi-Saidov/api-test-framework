@@ -1,0 +1,20 @@
+[
+  {
+    "id": 7064099602879,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Justin-952",
+    "photoUrls": [
+      "https://picsum.photos/198/387"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-dyUL"
+      }
+    ],
+    "status": "available"
+  }
+]

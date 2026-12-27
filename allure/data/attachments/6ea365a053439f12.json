@@ -1,0 +1,18 @@
+{
+  "id": 3365768109798,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "David-720",
+  "photoUrls": [
+    "https://placekittens.com/145/683"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-QYqn"
+    }
+  ],
+  "status": "available"
+}

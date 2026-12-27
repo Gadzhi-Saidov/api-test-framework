@@ -1,0 +1,18 @@
+{
+  "id": 3257561689074,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lee-794",
+  "photoUrls": [
+    "https://placekittens.com/89/216"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-SvUG"
+    }
+  ],
+  "status": "available"
+}

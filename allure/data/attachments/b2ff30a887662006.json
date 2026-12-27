@@ -1,0 +1,18 @@
+{
+  "id": 6005705180218,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kevin-792",
+  "photoUrls": [
+    "https://placekittens.com/609/248"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-BbGX"
+    }
+  ],
+  "status": "available"
+}

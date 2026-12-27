@@ -1,0 +1,18 @@
+{
+  "id": 6383708182309,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Raymond-165",
+  "photoUrls": [
+    "https://dummyimage.com/624x261"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hFoH"
+    }
+  ],
+  "status": "pending"
+}

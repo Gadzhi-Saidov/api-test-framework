@@ -1,0 +1,18 @@
+{
+  "id": 1837785049964,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "William-806",
+  "photoUrls": [
+    "https://picsum.photos/999/186"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-YjVM"
+    }
+  ],
+  "status": "available"
+}

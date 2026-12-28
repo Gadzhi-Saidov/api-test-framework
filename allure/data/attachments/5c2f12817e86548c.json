@@ -1,0 +1,18 @@
+{
+  "id": 1031907786539,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jennifer-215",
+  "photoUrls": [
+    "https://placekittens.com/479/868"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lkjz"
+    }
+  ],
+  "status": "available"
+}

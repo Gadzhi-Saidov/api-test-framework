@@ -1,0 +1,18 @@
+{
+  "id": 3392511322854,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sharon-219",
+  "photoUrls": [
+    "https://dummyimage.com/1004x919"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lYau"
+    }
+  ],
+  "status": "available"
+}

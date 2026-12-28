@@ -1,0 +1,20 @@
+[
+  {
+    "id": 7340757615829,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Courtney-272",
+    "photoUrls": [
+      "https://picsum.photos/869/442"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-ABuX"
+      }
+    ],
+    "status": "available"
+  }
+]

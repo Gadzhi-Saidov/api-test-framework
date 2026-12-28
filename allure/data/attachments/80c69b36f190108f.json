@@ -1,0 +1,18 @@
+{
+  "id": 3182919492300,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jose-951",
+  "photoUrls": [
+    "https://picsum.photos/48/512"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-HNHd"
+    }
+  ],
+  "status": "available"
+}

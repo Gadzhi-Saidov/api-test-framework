@@ -1,0 +1,18 @@
+{
+  "id": 7844341967688,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ann-453",
+  "photoUrls": [
+    "https://picsum.photos/128/840"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-IQFQ"
+    }
+  ],
+  "status": "available"
+}

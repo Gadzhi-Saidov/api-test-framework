@@ -1,0 +1,18 @@
+{
+  "id": 8464622946307,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michael-746",
+  "photoUrls": [
+    "https://dummyimage.com/611x393"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ylJO"
+    }
+  ],
+  "status": "available"
+}

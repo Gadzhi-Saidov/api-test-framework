@@ -1,0 +1,18 @@
+{
+  "id": 7460475489067,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Steven-667",
+  "photoUrls": [
+    "https://picsum.photos/437/323"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-EgAC"
+    }
+  ],
+  "status": "available"
+}

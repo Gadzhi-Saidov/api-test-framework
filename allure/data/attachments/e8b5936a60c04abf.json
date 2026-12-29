@@ -1,0 +1,18 @@
+{
+  "id": 1653981623885,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Charles-287",
+  "photoUrls": [
+    "https://placekittens.com/700/705"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-hGHl"
+    }
+  ],
+  "status": "available"
+}

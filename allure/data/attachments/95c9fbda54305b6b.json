@@ -1,0 +1,18 @@
+{
+  "id": 4013914334880,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Norma-466",
+  "photoUrls": [
+    "https://dummyimage.com/279x704"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-ZDmD"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1679935131569,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Amy-728",
+  "photoUrls": [
+    "https://placekittens.com/201/555"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-oKTI"
+    }
+  ],
+  "status": "available"
+}

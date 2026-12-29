@@ -1,0 +1,18 @@
+{
+  "id": 8993039233119,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Colleen-597",
+  "photoUrls": [
+    "https://picsum.photos/980/773"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Xjop"
+    }
+  ],
+  "status": "available"
+}

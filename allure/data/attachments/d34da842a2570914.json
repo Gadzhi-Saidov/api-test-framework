@@ -1,0 +1,18 @@
+{
+  "id": 415991871896,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Angela-781",
+  "photoUrls": [
+    "https://picsum.photos/436/224"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-YrDF"
+    }
+  ],
+  "status": "available"
+}

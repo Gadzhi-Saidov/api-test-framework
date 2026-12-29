@@ -1,0 +1,18 @@
+{
+  "id": 7674775227716,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jeffrey-131",
+  "photoUrls": [
+    "https://dummyimage.com/545x482"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vnuz"
+    }
+  ],
+  "status": "available"
+}

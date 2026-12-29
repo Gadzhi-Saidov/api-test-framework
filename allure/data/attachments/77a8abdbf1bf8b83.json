@@ -1,0 +1,18 @@
+{
+  "id": 5098209656633,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Danielle-225",
+  "photoUrls": [
+    "https://picsum.photos/788/405"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-Ylbu"
+    }
+  ],
+  "status": "available"
+}

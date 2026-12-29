@@ -1,0 +1,18 @@
+{
+  "id": 418725136688,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Ryan-675",
+  "photoUrls": [
+    "https://picsum.photos/74/662"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-oxiE"
+    }
+  ],
+  "status": "available"
+}

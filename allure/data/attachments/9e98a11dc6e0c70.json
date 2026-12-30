@@ -1,0 +1,18 @@
+{
+  "id": 6163402091561,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Keith-730",
+  "photoUrls": [
+    "https://picsum.photos/121/684"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bzeO"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 1243137961403,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Abigail-691",
+  "photoUrls": [
+    "https://placekittens.com/286/614"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-HAxu"
+    }
+  ],
+  "status": "available"
+}

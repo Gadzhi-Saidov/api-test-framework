@@ -1,0 +1,18 @@
+{
+  "id": 2825070346821,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Melinda-709",
+  "photoUrls": [
+    "https://placekittens.com/199/894"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-UTCC"
+    }
+  ],
+  "status": "available"
+}

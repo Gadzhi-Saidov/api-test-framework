@@ -1,0 +1,18 @@
+{
+  "id": 8263262722381,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jessica-342",
+  "photoUrls": [
+    "https://placekittens.com/75/465"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-lksQ"
+    }
+  ],
+  "status": "available"
+}

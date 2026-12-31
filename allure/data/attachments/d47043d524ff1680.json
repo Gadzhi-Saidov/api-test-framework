@@ -1,0 +1,18 @@
+{
+  "id": 4041166240794,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Vanessa-633",
+  "photoUrls": [
+    "https://placekittens.com/253/829"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-cSPN"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 2934534344866,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Matthew-990",
+  "photoUrls": [
+    "https://placekittens.com/967/877"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-SPdK"
+    }
+  ],
+  "status": "available"
+}

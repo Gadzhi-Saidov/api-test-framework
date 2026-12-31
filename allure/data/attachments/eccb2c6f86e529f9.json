@@ -1,0 +1,18 @@
+{
+  "id": 924236813262,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sarah-725",
+  "photoUrls": [
+    "https://placekittens.com/182/903"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-vnnD"
+    }
+  ],
+  "status": "available"
+}

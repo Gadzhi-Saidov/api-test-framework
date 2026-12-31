@@ -1,0 +1,18 @@
+{
+  "id": 8745471046522,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Sarah-658",
+  "photoUrls": [
+    "https://dummyimage.com/862x870"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-TPHZ"
+    }
+  ],
+  "status": "pending"
+}

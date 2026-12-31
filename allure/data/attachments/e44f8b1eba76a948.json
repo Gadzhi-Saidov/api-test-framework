@@ -1,0 +1,18 @@
+{
+  "id": 5452092634656,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Marc-976",
+  "photoUrls": [
+    "https://placekittens.com/11/736"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tGgR"
+    }
+  ],
+  "status": "available"
+}

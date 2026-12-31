@@ -1,0 +1,18 @@
+{
+  "id": 8936246463868,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Robert-871",
+  "photoUrls": [
+    "https://dummyimage.com/969x794"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-bZlX"
+    }
+  ],
+  "status": "available"
+}

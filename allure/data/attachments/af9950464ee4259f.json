@@ -1,0 +1,18 @@
+{
+  "id": 2616337759401,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Danny-829",
+  "photoUrls": [
+    "https://picsum.photos/124/776"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-WDrv"
+    }
+  ],
+  "status": "available"
+}

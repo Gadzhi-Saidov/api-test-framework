@@ -1,0 +1,18 @@
+{
+  "id": 1816331529720,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Danny-615",
+  "photoUrls": [
+    "https://dummyimage.com/495x329"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-qfqT"
+    }
+  ],
+  "status": "available"
+}

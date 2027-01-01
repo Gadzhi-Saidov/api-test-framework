@@ -1,0 +1,18 @@
+{
+  "id": 4007058367744,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Justin-293",
+  "photoUrls": [
+    "https://picsum.photos/230/793"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-zACn"
+    }
+  ],
+  "status": "pending"
+}

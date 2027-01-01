@@ -1,0 +1,18 @@
+{
+  "id": 5146390821532,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "William-450",
+  "photoUrls": [
+    "https://dummyimage.com/625x283"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GgzZ"
+    }
+  ],
+  "status": "available"
+}

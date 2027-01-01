@@ -1,0 +1,18 @@
+{
+  "id": 6669228639640,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Maria-510",
+  "photoUrls": [
+    "https://placekittens.com/737/752"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-rrmJ"
+    }
+  ],
+  "status": "available"
+}

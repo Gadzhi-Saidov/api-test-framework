@@ -1,0 +1,18 @@
+{
+  "id": 4289399402832,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Erica-376",
+  "photoUrls": [
+    "https://dummyimage.com/434x745"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-IArg"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 153277143380,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Connie-338",
+  "photoUrls": [
+    "https://picsum.photos/135/551"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GeSy"
+    }
+  ],
+  "status": "sold"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 8542384987332,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Albert-390",
+  "photoUrls": [
+    "https://placekittens.com/666/106"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-AFLr"
+    }
+  ],
+  "status": "available"
+}

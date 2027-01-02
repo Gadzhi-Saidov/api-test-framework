@@ -1,0 +1,18 @@
+{
+  "id": 7545966281356,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lisa-673",
+  "photoUrls": [
+    "https://dummyimage.com/216x961"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-CkFG"
+    }
+  ],
+  "status": "available"
+}

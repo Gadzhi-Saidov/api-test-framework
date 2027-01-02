@@ -1,0 +1,18 @@
+{
+  "id": 1165673387207,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Phillip-586",
+  "photoUrls": [
+    "https://placekittens.com/323/643"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-zaDU"
+    }
+  ],
+  "status": "available"
+}

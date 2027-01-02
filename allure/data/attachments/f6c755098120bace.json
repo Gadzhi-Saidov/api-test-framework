@@ -1,0 +1,18 @@
+{
+  "id": 259068384307,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Willie-758",
+  "photoUrls": [
+    "https://picsum.photos/979/231"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-mHPL"
+    }
+  ],
+  "status": "available"
+}

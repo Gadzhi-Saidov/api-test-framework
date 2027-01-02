@@ -1,0 +1,18 @@
+{
+  "id": 7212956316793,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Jesus-715",
+  "photoUrls": [
+    "https://placekittens.com/511/1024"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-LoNe"
+    }
+  ],
+  "status": "available"
+}

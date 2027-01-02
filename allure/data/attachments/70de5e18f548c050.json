@@ -1,0 +1,18 @@
+{
+  "id": 3794082585019,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Stephen-799",
+  "photoUrls": [
+    "https://picsum.photos/88/376"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-brMB"
+    }
+  ],
+  "status": "available"
+}

@@ -1,0 +1,18 @@
+{
+  "id": 5358534382318,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Laura-655",
+  "photoUrls": [
+    "https://placekittens.com/708/265"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tOgK"
+    }
+  ],
+  "status": "sold"
+}

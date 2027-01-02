@@ -1,0 +1,18 @@
+{
+  "id": 7330878642098,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Lori-434",
+  "photoUrls": [
+    "https://picsum.photos/898/437"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-sCzs"
+    }
+  ],
+  "status": "available"
+}

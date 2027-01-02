@@ -1,0 +1,18 @@
+{
+  "id": 8586322358332,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Michelle-116",
+  "photoUrls": [
+    "https://picsum.photos/559/604"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-QuBY"
+    }
+  ],
+  "status": "available"
+}

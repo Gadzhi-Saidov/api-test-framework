@@ -1,0 +1,18 @@
+{
+  "id": 3864945184407,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Leslie-161",
+  "photoUrls": [
+    "https://placekittens.com/631/886"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-eLxu"
+    }
+  ],
+  "status": "available"
+}

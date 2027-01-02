@@ -1,0 +1,18 @@
+{
+  "id": 3906491530591,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Veronica-271",
+  "photoUrls": [
+    "https://picsum.photos/72/2"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-GWbE"
+    }
+  ],
+  "status": "available"
+}

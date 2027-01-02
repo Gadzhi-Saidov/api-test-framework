@@ -1,0 +1,18 @@
+{
+  "id": 5674371927101,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Carla-473",
+  "photoUrls": [
+    "https://placekittens.com/265/496"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-XgDr"
+    }
+  ],
+  "status": "available"
+}

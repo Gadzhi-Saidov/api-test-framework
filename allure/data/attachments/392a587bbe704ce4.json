@@ -1,0 +1,18 @@
+{
+  "id": 5598580836088,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Kimberly-856",
+  "photoUrls": [
+    "https://dummyimage.com/925x985"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-tWmA"
+    }
+  ],
+  "status": "available"
+}

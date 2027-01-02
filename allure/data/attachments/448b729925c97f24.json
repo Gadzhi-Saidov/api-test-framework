@@ -1,0 +1,18 @@
+{
+  "id": 8574191421508,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Alexander-422",
+  "photoUrls": [
+    "https://placekittens.com/853/407"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-urLK"
+    }
+  ],
+  "status": "available"
+}

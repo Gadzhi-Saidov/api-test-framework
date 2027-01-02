@@ -1,0 +1,18 @@
+{
+  "id": 241251472188,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Joseph-397",
+  "photoUrls": [
+    "https://placekittens.com/863/701"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-DYJB"
+    }
+  ],
+  "status": "pending"
+}

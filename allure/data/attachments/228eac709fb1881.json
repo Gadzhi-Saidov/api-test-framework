@@ -1,0 +1,18 @@
+{
+  "id": 8037613447790,
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "name": "Joseph-450",
+  "photoUrls": [
+    "https://picsum.photos/1012/327"
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "qa-kZPm"
+    }
+  ],
+  "status": "available"
+}

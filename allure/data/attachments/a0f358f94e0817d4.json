@@ -1,0 +1,20 @@
+[
+  {
+    "id": 475544247390,
+    "category": {
+      "id": 1,
+      "name": "Dogs"
+    },
+    "name": "Patricia-717",
+    "photoUrls": [
+      "https://dummyimage.com/186x646"
+    ],
+    "tags": [
+      {
+        "id": 1,
+        "name": "qa-FPEA"
+      }
+    ],
+    "status": "available"
+  }
+]
